@@ -26,6 +26,8 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 ## Input Voltage Range
 
+The input voltage range on our servo driver is ±10V.
+
 ### Board Configuration
 
 The input voltage range is configured by the presence/absence of solder bridges on the R42 and R123 jumpers. (see page 12 of the manual)
@@ -35,6 +37,8 @@ The input voltage range is configured by the presence/absence of solder bridges 
 |      SHORT |        SHORT|           ±3V |
 |      SHORT |        OPEN |           ±5V |
 |       OPEN |        OPEN |          ±10V |
+
+On our board: **R42 and R123 are open.** Though it looks as if there was previously solder on R42 that was removed.
 
 ## J3 Connector on the QuantumDrive-4000 Servo Driver
 
