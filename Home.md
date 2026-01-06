@@ -1,6 +1,8 @@
 Welcome to the iSIM wiki!
 
-# Start Up Procedure
+# Common Procedures
+
+## Start Up Procedure
  
 1. Turn off the computer.
 2. Turn on power switch 1.
@@ -9,7 +11,7 @@ Welcome to the iSIM wiki!
 5. Log in to Windows using your EPFL user account.
 6. Turn on power switch 2.
 
-# Shutdown Procedure
+## Shutdown Procedure
 
 1. Log out of Windows.
 2. Turn off power switch 2.
