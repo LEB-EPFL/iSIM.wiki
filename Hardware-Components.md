@@ -14,3 +14,8 @@
   - 16 bits
   - 8 analog channels
   - 1 MS/s
+
+## Lasers
+
+- 488 nm: Coherent Sapphire
+- 561 nm: Laser Quantum (now Novanta Photonics) Gem
