@@ -24,6 +24,16 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 # Galvanometer
 
+## Test Procedure
+
+1. Power on the galvo and NI DAQ (power switch number 1)
+2. Open NI Measurement & Automation Explorer (NI MAX) software
+3. Expand `Devices and Interfaces` and select the NI PCI-6733 device.
+4. Select `Test Panels...`.
+5. Select the `Analog Output` tab.
+6. Select the `Dev1/ao0` Channel Name.
+7. Adjust the output voltage between -1 V and 1 V, pressing `Update` after each change. Confirm that the galvo mirror rotates after each change.
+
 ## Input Voltage Range
 
 The input voltage range on our servo driver is ±10V.
@@ -62,3 +72,10 @@ Control signals are delivered over the J3 connector. With the heatsink in the to
 - There is a solder bridge across R77 on the driver board.
 
  We can still apply a positive or negative voltage to the +Command pin for the full range; the voltage is just referenced to ground.
+
+## Rotation Direction
+
+Looking from above the galvo:
+
+- **Increasing voltage**: Clockwise
+- **Decreasing voltage** Counterclockwise
