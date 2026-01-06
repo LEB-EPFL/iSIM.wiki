@@ -38,7 +38,7 @@ The input voltage range is configured by the presence/absence of solder bridges 
 |      SHORT |        OPEN |           ±5V |
 |       OPEN |        OPEN |          ±10V |
 
-On our board: **R42 and R123 are open.** Though it looks as if there was previously solder on R42 that was removed.
+On our board: **R42 and R123 are open,** though it looks as if there was previously solder on R42 that was removed.
 
 ## J3 Connector on the QuantumDrive-4000 Servo Driver
 
