@@ -33,9 +33,14 @@ Control signals are delivered over the J3 connector. With the heatsink in the to
 |        4 |       3 |
 |        2 |       1 |
 
-1. +Command
-2. Ground
-3. -Command
+1. +Command (black cable)
+2. Ground (green cable)
+3. -Command (white cable)
 4. Offset Adjust (unused)
 
-Pins 2 and 3 are shorted. In addition, there is a solder bridge across R77 on the driver board.
+### Single ended operation
+
+**The servo driver is configured for single-ended operation.** This is achieved by:
+
+- Pins 2 and 3 are shorted together.
+- There is a solder bridge across R77 on the driver board.
