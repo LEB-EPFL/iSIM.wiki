@@ -38,7 +38,7 @@ Control signals are delivered over the J3 connector. With the heatsink in the to
 3. -Command (white cable)
 4. Offset Adjust (unused)
 
-### Single ended operation
+### Single-ended operation
 
 **The servo driver is configured for single-ended operation.** This is achieved by:
 
