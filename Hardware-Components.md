@@ -2,8 +2,10 @@
 
 ## Galvanometer Mirror
 
-- 
-- Batch No. 1446
+- QS-12, N-2071, Nutfield Technology
+- Control Electronics
+  - QuantumDrive-4000 Servo Driver (from Nutfield)
+  - Convel Power Supply, Batch No. 1446
 
 ## NI DAQ Board
 
