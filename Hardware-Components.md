@@ -10,4 +10,7 @@
 ## NI DAQ Board
 
 - NI BNC-2110 (Terminal Block)
-- NI PCI-6773 (PCI Interface Card)
+- NI PCI-6773 (PCI DAQ Card)
+  - 16 bits
+  - 8 analog channels
+  - 1 MS/s
