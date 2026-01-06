@@ -24,6 +24,18 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 # Galvanometer
 
+## Input Voltage Range
+
+### Board Configuration
+
+The input voltage range is configured by the presence/absence of solder bridges on the R42 and R123 jumpers. (see page 12 of the manual)
+
+| R42 Status | R123 Status | Command Range |
+|------------|-------------|---------------|
+|      SHORT |        SHORT|           ±3V |
+|      SHORT |        OPEN |           ±5V |
+|       OPEN |        OPEN |          ±10V |
+
 ## J3 Connector on the QuantumDrive-4000 Servo Driver
 
 Control signals are delivered over the J3 connector. With the heatsink in the top-left of the board, the pinout is:
