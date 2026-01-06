@@ -1,9 +1,16 @@
 Welcome to the iSIM wiki!
 
-# Turn on sequence
-* Computer off
-* Switch 1 on
-* wait(~1min)
-* computer on
-* wait(login)
-* Switch 2 on
+# Start Up Procedure
+ 
+1. Turn off the computer.
+2. Turn on power switch 1.
+3. Wait ~1 minute for the Photometrics camera to initialize. The orange light on the back will stop blinking when it is ready to continue.
+4. Turn on the computer.
+5. Log in to Windows using your EPFL user account.
+6. Turn on power switch 2.
+
+# Shutdown Procedure
+
+1. Log out of Windows.
+2. Turn off power switch 2.
+3. Turn off power switch 1. 
