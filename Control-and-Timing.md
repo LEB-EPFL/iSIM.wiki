@@ -1,6 +1,6 @@
-# NI DAQ Boards
-
 Controls and synchronizes the galvanometer mirror, camera, and other devices
+
+# DAQ
 
 ## Hardware
 
@@ -21,3 +21,21 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 ## Misc
 
 - No ground cable on laser control BNCs?! (AO 3, 4, and 5)
+
+# Galvanometer
+
+## J3 Connector on the QuantumDrive-4000 Servo Driver
+
+Control signals are delivered over the J3 connector. With the heatsink in the top-left of the board, the pinout is:
+
+| Column 1 | Column 2|
+|----------|---------|
+|        4 |       3 |
+|        2 |       1 |
+
+1. +Command
+2. Ground
+3. -Command
+4. Offset Adjust (unused)
+
+Pins 2 and 3 are shorted. In addition, there is a solder bridge across R77 on the driver board.
