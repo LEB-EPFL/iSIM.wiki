@@ -60,3 +60,5 @@ Control signals are delivered over the J3 connector. With the heatsink in the to
 
 - Pins 2 and 3 are shorted together.
 - There is a solder bridge across R77 on the driver board.
+
+ We can still apply a positive or negative voltage to the +Command pin for the full range; the voltage is just referenced to ground.
