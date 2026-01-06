@@ -75,7 +75,7 @@ Control signals are delivered over the J3 connector. With the heatsink in the to
 
 ## Rotation Direction
 
-Looking from above the galvo:
+Looking at the galvo from above:
 
 - **Increasing voltage**: Clockwise
 - **Decreasing voltage** Counterclockwise
