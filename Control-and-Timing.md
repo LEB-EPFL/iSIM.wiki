@@ -33,7 +33,7 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 The `Samples to Write` (N) field is the number of samples per waveform period. The `Rate` (f) field is the number of samples per second. If `T_w` is the period of the waveform, then: `T_w = N / f`. You can verify this period with the oscilloscope.
 
-For example, 10 samples to write at 500 Hz produces a waveform with a 20 ms period.
+For example, 10 samples to write at 500 Hz produces a waveform with a 20 ms period. Note that 100 samples at 5 kHz produces a waveform with the same 20 ms period but that is much smoother due to there being more samples.
 
 # Galvanometer
 
