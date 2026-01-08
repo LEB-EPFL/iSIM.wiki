@@ -35,6 +35,14 @@ The `Samples to Write` (N) field is the number of samples per waveform period. T
 
 For example, 10 samples to write at 500 Hz produces a waveform with a 20 ms period. Note that 100 samples at 5 kHz produces a waveform with the same 20 ms period but that is much smoother due to there being more samples.
 
+### Voltage Range
+
+The peak-to-peak voltage (V_pp) range of the waveform should match the NI MAX settings. If they don't:
+
+- Check that the probe attenuation on the oscilloscope is set to 1x. A normal BNC cable has no attenuation, unlike common oscilloscope probes that have 10x attenuation.
+  - Double tap the channel badge on the Tektronix MSO24 and then select `Probe Setup` to change this setting.
+- Check the VAC with a multimeter, which outputs RMS voltage. VAC = V_pp / 2 / sqrt(3) for a symmetric triangle wave. For example, a 2 V_pp triangle waveform should produce an approximate 0.58 VAC reading.
+
 # Galvanometer
 
 ## Test Procedure: Mirror Positioning
