@@ -22,9 +22,20 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 - No ground cable on laser control BNCs?! (AO 3, 4, and 5)
 
+## Test Procedure: Analog Output Waveform
+
+- Open NI MAX
+- Select `NI-DAQmx Tasks`. Choose the `AnalogVoltageWaveform` task. If it doesn't exist, create it in the `Devices and Interfaces` panel for the PCI-6733 device.
+- Connect a BNC cable to the configured analog output channel (I used ao6). You might need to unplug an existing cable.
+- Connect the oscilloscope to the other end of the cable.
+- Select `Triangle Wave` for Test Signal Type.
+- Choose `Continuous Samples` for generation mode.
+
+The `Samples to Write` (N) field is the number of samples per waveform period. The `Rate` (f) field is the number of samples per second. If T_w is the period of the waveform, then: `T_w = N / f`. You can verify this period with the oscilloscope.
+
 # Galvanometer
 
-## Test Procedure
+## Test Procedure: Mirror Positioning
 
 1. Power on the galvo and NI DAQ (power switch number 1)
 2. Open NI Measurement & Automation Explorer (NI MAX) software
