@@ -31,7 +31,9 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 - Select `Triangle Wave` for Test Signal Type.
 - Choose `Continuous Samples` for generation mode.
 
-The `Samples to Write` (N) field is the number of samples per waveform period. The `Rate` (f) field is the number of samples per second. If T_w is the period of the waveform, then: `T_w = N / f`. You can verify this period with the oscilloscope.
+The `Samples to Write` (N) field is the number of samples per waveform period. The `Rate` (f) field is the number of samples per second. If `T_w` is the period of the waveform, then: `T_w = N / f`. You can verify this period with the oscilloscope.
+
+For example, 10 samples to write at 500 Hz produces a waveform with a 20 ms period.
 
 # Galvanometer
 
