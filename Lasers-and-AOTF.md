@@ -44,7 +44,7 @@ Query format: `?query`
 - `OFF`
 - `ON`
 - `CONTROL=CURRENT|POWER`: Set to constant current or power mode
-- `POWER=?`: Get the current power
+- `POWER?`: Get the current power
 - `POWER=XXX`: Set the power to XXX in mW
 
 # AOTF
