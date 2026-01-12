@@ -19,3 +19,8 @@
 
 - 488 nm: Coherent Sapphire
 - 561 nm: Laser Quantum (now Novanta Photonics) Gem
+
+## AOTF and Synthesizer
+
+- AA Optoelectronic AOTFnc-400.650-TN
+- AA Optoelectronic MPDS8c-D65-22-74.158-RS
