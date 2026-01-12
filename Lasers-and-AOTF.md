@@ -24,6 +24,29 @@ Query format: `?query`
 - `?P`: Read laser power. Light servo must be enabled (L=1).
 - `P=[30,330]` Set laser power. Light servo must be enabled (L=1).
 
+# 561 nm Laser
+
+## Hardware
+
+- Laser Quantum (now Novanta Photonics) Gem
+- SMD12 Power Supply Unit
+
+## Serial Control
+
+### Settings
+
+- COM Port (2026/01/12): 6
+- Baud: 9600 bps
+- Line terminator: CR LF (carriage return + line feed)
+
+### Commands
+
+- `OFF`
+- `ON`
+- `CONTROL=CURRENT|POWER`: Set to constant current or power mode
+- `POWER=?`: Get the current power
+- `POWER=XXX`: Set the power to XXX in mW
+
 # AOTF
 
 The AOTF settings are stored in the device's EEPROM so that it requires only the NI-DAQ signals to control.
