@@ -10,9 +10,9 @@
 
 ### D-Sub 25
 
-- Pin 11: Channel 2 
-- Pin 12: Channel 1
-- Pin 13: Blanking  (BLK)
+- Pin 11: Channel 2 (561 nm laser) **Red Wire**
+- Pin 12: Channel 1 (488 nm laser) **Green Wire**
+- Pin 13: Blanking  (BLK) **Black Wire**
 - Pin 14: Ground (GND) 
 - Pin 15: Ground (GND)
 - Pin 16: Ground (GND)
