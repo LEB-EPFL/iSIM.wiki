@@ -1,3 +1,29 @@
+# 488 nm Laser
+
+## Hardware
+
+- Coherent Sapphire
+
+## Serial Control
+
+### Settings
+
+- COM Port (2026/01/12): 7
+- Baud: 19200 bps
+- Line terminator: CR (carriage return)
+
+### Commands
+
+Command format: `command=<value>`
+Query format: `?query`
+
+- `?E`: Echo status
+- `E= 0|1`: Echo off|on
+- `?L`: Light servo status
+- `L=0|1`: Light servo off|on. TEC servo must be on (T=1) to enable
+- `?P`: Read laser power. Light servo must be enabled (L=1).
+- `P=[30,330]` Set laser power. Light servo must be enabled (L=1).
+
 # AOTF
 
 The AOTF settings are stored in the device's EEPROM so that it requires only the NI-DAQ signals to control.
@@ -38,5 +64,5 @@ Date: **2026/01/12**
 - Pin 15: Ground (GND)
 - Pin 16: Ground (GND)
 
-## Test Laser Control
+# Test Procedure: 488 nm Laser On/Off and Power
 
