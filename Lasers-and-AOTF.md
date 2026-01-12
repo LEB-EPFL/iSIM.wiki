@@ -75,7 +75,9 @@ Date: **2026/01/12**
 1. Open the NI MAX software.
 1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 4` (488 nm laser) channels.
 1. Select a `Square Wave` test signal type
-1. For the Blanking channel voltage, set the range to [0V, 5V].
-1. For the 488 nm modulation channel, set the range to [0V, 1V]. (the maximum is 10 V, so this should be approximately 10% power)
-1. For timing, set Generation Mode to `Continuous Samples`, Samples to Write to `1000`, and Rate (Hz) to `500`. This should generate a square wave with 50% duty cycle and period of 2 seconds.
+1. For the Blanking channel voltage, set the range to [0V, 10V].
+1. For the 488 nm modulation channel, set the range to [0V, 10V].
+1. For timing, set Generation Mode to `1 Sample (On Demand)`.
+1. Set the blanking channel voltage to 10 V
+1. Vary the 488nm modulation channel between 0 and 10 V. You should see the laser power after the AOTF vary accordingly.
 
