@@ -66,7 +66,7 @@ Date: **2026/01/12**
 - Pin 15: Ground (GND)
 - Pin 16: Ground (GND)
 
-# Test Procedure: 488 nm Laser On/Off and Power
+# Test Procedure: 488 nm Laser On/Off and Power Adjustment
 
 1. Power on power switch 1 and the PC. Log into Windows.
 1. Open termite. Connect to 488 nm laser COM port (see above for number). (Use a baud rate of 19200 and CR line terminator.)
