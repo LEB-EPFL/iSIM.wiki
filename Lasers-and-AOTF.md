@@ -1,5 +1,7 @@
 # AOTF
 
+The AOTF settings are stored in the device's EEPROM so that it requires only the NI-DAQ signals to control.
+
 ## Hardware
 
 - AA Optoelectronic AOTFnc-400.650-TN
