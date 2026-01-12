@@ -28,6 +28,8 @@ Query format: `?query`
 
 The AOTF settings are stored in the device's EEPROM so that it requires only the NI-DAQ signals to control.
 
+The blanking input is analog, not digital! Maximum voltage corresponds to AOTF max. voltage setting, which is 10 V (2026/01/12).
+
 ## Hardware
 
 - AA Optoelectronic AOTFnc-400.650-TN
@@ -70,3 +72,10 @@ Date: **2026/01/12**
 1. Open termite. Connect to 488 nm laser COM port (see above for number). (Use a baud rate of 19200 and CR line terminator.)
 1. Enable laser servo with command `L=1`
 1. Set output power to minimum value of 30 mw `P=30`.
+1. Open the NI MAX software.
+1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 4` (488 nm laser) channels.
+1. Select a `Square Wave` test signal type
+1. For the Blanking channel voltage, set the range to [0V, 5V].
+1. For the 488 nm modulation channel, set the range to [0V, 1V]. (the maximum is 10 V, so this should be approximately 10% power)
+1. For timing, set Generation Mode to `Continuous Samples`, Samples to Write to `1000`, and Rate (Hz) to `500`. This should generate a square wave with 50% duty cycle and period of 2 seconds.
+
