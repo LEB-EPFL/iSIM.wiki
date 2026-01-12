@@ -19,6 +19,10 @@ Welcome to the iSIM wiki!
 
 # Test Procedures
 
+## 488 nm Laser On/Off and Power Adjustment via the AOTF
+
+<https://github.com/LEB-EPFL/iSIM/wiki/Lasers-and-AOTF#test-procedure-488-nm-laser-onoff-and-power-adjustment>
+
 ## Generate Analog Waveforms with the NI-DAQ
 
 <https://github.com/LEB-EPFL/iSIM/wiki/Control-and-Timing#test-procedure-analog-output-waveform>
@@ -26,7 +30,3 @@ Welcome to the iSIM wiki!
 ## Mirror Positioning
 
 <https://github.com/LEB-EPFL/iSIM/wiki/Control-and-Timing#test-procedure-mirror-positioning>
-
-## 488 nm Laser On/Off and Power Adjustment via the AOTF
-
-<https://github.com/LEB-EPFL/iSIM/wiki/Lasers-and-AOTF#test-procedure-488-nm-laser-onoff-and-power-adjustment>
