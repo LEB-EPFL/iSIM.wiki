@@ -16,7 +16,9 @@
 - Located in `C:\Software\AAOptoelectronic`
 - Be sure to connect to the correct COM port
 
-#### Config (2026/01/12)
+#### Config
+
+Date: **2026/01/12**
  
 <img width="946" height="1369" alt="image" src="https://github.com/user-attachments/assets/9b106716-72ee-4bbb-9ba3-28b3360ee86f" />
 <img width="946" height="1369" alt="image" src="https://github.com/user-attachments/assets/b5ae5279-199b-4a3a-af8e-ae4bff011bf8" />
