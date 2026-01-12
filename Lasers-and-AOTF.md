@@ -66,3 +66,7 @@ Date: **2026/01/12**
 
 # Test Procedure: 488 nm Laser On/Off and Power
 
+1. Power on power switch 1 and the PC. Log into Windows.
+1. Open termite. Connect to 488 nm laser COM port (see above for number). (Use a baud rate of 19200 and CR line terminator.)
+1. Enable laser servo with command `L=1`
+1. Set output power to minimum value of 30 mw `P=30`.
