@@ -22,3 +22,7 @@ Welcome to the iSIM wiki!
 ## Generate Analog Waveforms with the NI-DAQ
 
 <https://github.com/LEB-EPFL/iSIM/wiki/Control-and-Timing#test-procedure-analog-output-waveform>
+
+## Mirror Positioning
+
+<https://github.com/LEB-EPFL/iSIM/wiki/Control-and-Timing#test-procedure-mirror-positioning>
