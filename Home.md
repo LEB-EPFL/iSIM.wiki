@@ -15,4 +15,10 @@ Welcome to the iSIM wiki!
 
 1. Log out of Windows.
 2. Turn off power switch 2.
-3. Turn off power switch 1. 
+3. Turn off power switch 1.
+
+# Test Procedures
+
+## Generate Analog Waveforms with the NI-DAQ
+
+<https://github.com/LEB-EPFL/iSIM/wiki/Control-and-Timing#test-procedure-analog-output-waveform>
