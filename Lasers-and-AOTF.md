@@ -104,3 +104,17 @@ Date: **2026/01/12**
 1. Set the blanking channel voltage to 10 V
 1. Vary the 488nm modulation channel between 0 and 10 V. You should see the laser power after the AOTF vary accordingly.
 
+# Test Procedure: 561 nm Laser On/Off and Power Adjustment
+
+1. Power on power switch 1 and the PC. Log into Windows.
+1. Open termite. Connect to 561 nm laser COM port (see above for number). (Use a baud rate of 9600 and CR-LF line terminator.)
+1. Turn on the laser with command `on`
+1. Open the NI MAX software.
+1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 5` (561 nm laser) channels.
+1. Select a `Square Wave` test signal type
+1. For the Blanking channel voltage, set the range to [0V, 10V].
+1. For the 561 nm modulation channel, set the range to [0V, 10V].
+1. For timing, set Generation Mode to `1 Sample (On Demand)`.
+1. Set the blanking channel voltage to 10 V
+1. Vary the 561 nm modulation channel between 0 and 10 V. You should see the laser power after the AOTF vary accordingly.
+
