@@ -1,13 +1,11 @@
-# Hardware Components
-
-## Galvanometer Mirror
+# Galvanometer Mirror
 
 - QS-12, N-2071, Nutfield Technology
 - Control Electronics
   - QuantumDrive-4000 Servo Driver (from Nutfield)
   - Convel Power Supply, Batch No. 1446
 
-## NI DAQ Board
+# NI DAQ Board
 
 - NI BNC-2110 (Terminal Block)
 - NI PCI-6773 (PCI DAQ Card)
@@ -15,17 +13,17 @@
   - 8 analog channels
   - 1 MS/s
 
-## Lasers
+# Lasers
 
 - 488 nm: Coherent Sapphire
 - 561 nm: Laser Quantum (now Novanta Photonics) Gem
 
-## AOTF and Synthesizer
+# AOTF and Synthesizer
 
 - AA Optoelectronic AOTFnc-400.650-TN
 - AA Optoelectronic MPDS8c-D65-22-74.158-RS
 
-## XYZ Sample Positioners
+# XYZ Sample Positioners
 
 - Platform Assembly: MCL RM21-AZ-AXY-RMS-M
 
@@ -35,14 +33,14 @@
   - Z-axis displacement: 202.161 um
   - Step response: 46 ms (time to traverse 10-90% of the commanded input value)
 
-## Optics
+# Optics
 
-### Objectives
+## Objectives
 
 - Olympus PLAPON60xO/1.42 (N1489500) Objective (Primary)
 - Olympus APON60XOTIRF/1.49 (N2709400) Objective
 
-### Scan System
+## Scan System
 
 - 4x Special Optics 55-S190-60-VIS Scan Lenses
   - Serial no.'s:
@@ -51,7 +49,7 @@
     1. 14056A-3
     1. 14056A-4
 
-### Filters and Dichroics
+## Filters and Dichroics
 
 - Dichroic: Semrock F58-488S Dual Line Laser Beam Splitter
   - Reflection: 471 nm - 491 nm and 559 nm - 568 nm > 94%
