@@ -26,6 +26,11 @@
 # XYZ Sample Positioners
 
 - Platform Assembly: MCL RM21-AZ-AXY-RMS-M
+  - Travel range
+    - XY: 25 mm
+    - Z: 200 um
+  - RM21 Fixed Objective Holder
+  - Serial No.'s: MCL-uS2081 (stage) and MCL-uD2081 (controller)
 
 - MCL Nano-Z200 Stage (serial no. MCLS03456)
   - ND1-USB161 Controller (MCLC03456)
