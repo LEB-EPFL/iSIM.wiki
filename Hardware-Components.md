@@ -31,12 +31,13 @@
     - Z: 200 um
   - RM21 Fixed Objective Holder
   - Serial No.'s: MCL-uS2081 (stage) and MCL-uD2081 (controller)
-
-- MCL Nano-Z200 Stage (serial no. MCLS03456)
+- MCL Nano-Z200 Stage Positioner (serial no. MCLS03456)
   - ND1-USB161 Controller (MCLC03456)
   - 0 V to 10 V Analog Input
   - Z-axis displacement: 202.161 um
   - Step response: 46 ms (time to traverse 10-90% of the commanded input value)
+- MCL Micro-Drive XY Stage Positioner
+  - 
 
 # Optics
 
