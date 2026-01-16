@@ -24,3 +24,36 @@
 
 - AA Optoelectronic AOTFnc-400.650-TN
 - AA Optoelectronic MPDS8c-D65-22-74.158-RS
+
+## XYZ Sample Positioners
+
+- Platform Assembly: MCL RM21-AZ-AXY-RMS-M
+
+- MCL Nano-Z200 Stage (serial no. MCLS03456)
+  - ND1-USB161 Controller (MCLC03456)
+  - 0 V to 10 V Analog Input
+  - Z-axis displacement: 202.161 um
+  - Step response: 46 ms (time to traverse 10-90% of the commanded input value)
+
+## Optics
+
+### Objectives
+
+- Olympus PLAPON60xO/1.42 (N1489500) Objective (Primary)
+- Olympus APON60XOTIRF/1.49 (N2709400) Objective
+
+### Scan System
+
+- 4x Special Optics 55-S190-60-VIS Scan Lenses
+  - Serial no.'s:
+    1. 14056A-1
+    1. 14056A-2
+    1. 14056A-3
+    1. 14056A-4
+
+### Filters and Dichroics
+
+- Dichroic: Semrock F58-488S Dual Line Laser Beam Splitter
+  - Reflection: 471 nm - 491 nm and 559 nm - 568 nm > 94%
+  - Transmission: 503 - 543 nm and 582 - 800 nm > 93%
+  - Dimensions: 25.2 mm x 35.6 mm x 3 mm
