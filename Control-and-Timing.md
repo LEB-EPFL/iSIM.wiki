@@ -51,7 +51,7 @@ The peak-to-peak voltage (V_pp) range of the waveform should match the NI MAX se
   - Use when you want a specific exposure time
   - Exposure time specifies trigger high time
   - Expose out is high when all rows are exposing simultaneously
-- `Rolling Shutter Mode`
+- `Rolling Shutter Mode` (**Default**)
   - Use when you want a specific acquisition speed
   - Exposure time specifies total frame time
   - Expose out is high when all rows are exposing simultaneously
