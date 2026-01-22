@@ -53,6 +53,21 @@ The peak-to-peak voltage (V_pp) range of the waveform should match the NI MAX se
   - Use when you want a specific acquisition speed
   - Exposure time specifies total frame time
   - Expose out is high when all rows are exposing simultaneously
+
+### Rolling Shutter Minimum Frame Intervals
+
+In rolling shutter mode, the exposure time corresponds to the time that **all** rows are exposing simultaneously. Due to their staggered individual exposure times, it's possible to set the exposure time setting (i.e. frame interval) to a value so small that all of the rows are never simultaneously exposing.
+
+The following table is the exposure time setting where all the rows are exposing simultaneously for about 50 us to 500 us. These were determined by monitoring the exposure out signal on an oscilloscope.
+
+|  Readout Rate  | Frame Size, px | Exposure Time, ms |
+|----------------|----------------|-------------------|
+| 200 MHz 11 bit | 2048 x 2048 |                   16 |
+| 200 MHz 11 bit | 1024 x 1024 |                    8 |
+| 200 MHz 11 bit |   512 x 512 |                    4 |
+| 100 MHz 16 bit | 2048 x 2048 |                   23 |
+| 100 MHz 16 bit | 1024 x 1024 |                   12 |
+| 100 MHz 16 bit |   512 x 512 |                    6 |
    
 
 # Galvanometer
