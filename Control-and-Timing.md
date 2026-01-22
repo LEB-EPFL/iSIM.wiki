@@ -43,6 +43,20 @@ The peak-to-peak voltage (V_pp) range of the waveform should match the NI MAX se
   - Double tap the channel badge on the Tektronix MSO24 and then select `Probe Setup` to change this setting.
 - Check the VAC with a multimeter, which outputs RMS voltage. VAC = V_pp / 2 / sqrt(3) for a symmetric triangle wave. For example, a 2 V_pp triangle waveform should produce an approximate 0.58 VAC reading.
 
+# Camera
+
+## Expose Out Modes
+
+- `All Rows Mode`
+  - Use when you want a specific exposure time
+  - Exposure time specifies trigger high time
+  - Expose out is high when all rows are exposing simultaneously
+- `Rolling Shutter Mode`
+  - Use when you want a specific acquisition speed
+  - Exposure time specifies total frame time
+  - Expose out is high when all rows are exposing simultaneously
+   
+
 # Galvanometer
 
 ## Test Procedure: Mirror Positioning
