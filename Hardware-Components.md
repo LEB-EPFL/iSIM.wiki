@@ -13,6 +13,10 @@
   - 8 analog channels
   - 1 MS/s
 
+# Camera
+
+- Photometrics Prime BSI (serial no. A18H204007)
+
 # Lasers
 
 - 488 nm: Coherent Sapphire
