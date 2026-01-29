@@ -54,20 +54,31 @@ The peak-to-peak voltage (V_pp) range of the waveform should match the NI MAX se
   - Exposure time specifies total frame time
   - Expose out is high when all rows are exposing simultaneously
 
-### Rolling Shutter Minimum Frame Intervals
+### Rolling Shutter Readout Times/Minimum Frame Intervals
 
 In rolling shutter mode, the exposure time corresponds to the time that **all** rows are exposing simultaneously. Due to their staggered individual exposure times, it's possible to set the exposure time setting (i.e. frame interval) to a value so small that all of the rows are never simultaneously exposing.
 
-The following table is the exposure time setting where all the rows are exposing simultaneously for about 50 us to 500 us. These were determined by monitoring the exposure out signal on an oscilloscope.
+This situations occurs when the exposure time is less than or equal to the readout time. The readout time of a frame depends on a few settings, such as
 
-|  Readout Rate  | Frame Size, px |        Gain | Exposure Time, ms |
-|----------------|----------------|-------------|-------------------|
-| 200 MHz 11 bit |    2048 x 2048 | 1-Full well |                16 |
-| 200 MHz 11 bit |    1024 x 1024 | 1-Full well |                 8 |
-| 200 MHz 11 bit |      512 x 512 | 1-Full well |                 4 |
-| 100 MHz 16 bit |    2048 x 2048 |       1-HDR |                23 |
-| 100 MHz 16 bit |    1024 x 1024 |       1-HDR |                12 |
-| 100 MHz 16 bit |      512 x 512 |       1-HDR |                 6 |
+1. Number of rows in the ROI (**the number of columns in the ROI doesn't change the readout time**)
+1. The readout rate
+
+Importantly, the readout rate sets the minimum exposure time setting of the camera. Below this value, there is never a moment when all rows are simultaneously exposing.
+
+The table below lists the readout times for different camera settings.
+
+|  Readout Rate  | Number of Rows, px |        Gain | Readout Time, ms |
+|----------------|--------------------|-------------|------------------|
+| 200 MHz 11 bit |               2048 | 1-Full well |            15.86 |
+| 200 MHz 11 bit |               1024 | 1-Full well |             7.95 |
+| 200 MHz 11 bit |                512 | 1-Full well |             3.98 |
+| 200 MHz 11 bit |                256 | 1-Full well |             2.01 |
+| 200 MHz 11 bit |                128 | 1-Full well |             1.01 |
+| 100 MHz 16 bit |               2048 |       1-HDR |            22.94 |
+| 100 MHz 16 bit |               1024 |       1-HDR |            11.49 |
+| 100 MHz 16 bit |                512 |       1-HDR |             5.75 |
+| 100 MHz 16 bit |                256 |       1-HDR |             2.88 |
+| 100 MHz 16 bit |                128 |       1-HDR |             1.46 |
 
 # Galvanometer
 
