@@ -65,7 +65,7 @@ This situations occurs when the exposure time is less than or equal to the reado
 
 Importantly, the readout rate sets the minimum exposure time setting of the camera. Below this value, there is never a moment when all rows are simultaneously exposing.
 
-The table below lists the readout times for different camera settings.
+The table below lists the readout times for different camera settings. In 200 MHz 11 bit mode, the gain does not change the readout time, so it is the same regardless of whether it is set to `Full well`, `Balanced`, or `Sensitivity`.
 
 |  Readout Rate  | Number of Rows, px |        Gain | Readout Time, ms |
 |----------------|--------------------|-------------|------------------|
