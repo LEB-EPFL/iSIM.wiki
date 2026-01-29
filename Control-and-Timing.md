@@ -80,6 +80,8 @@ The table below lists the readout times for different camera settings. In 200 MH
 | 100 MHz 16 bit |                256 |       1-HDR |             2.88 |
 | 100 MHz 16 bit |                128 |       1-HDR |             1.46 |
 
+In Micro-Manager, you can get the readout time from the camera device property `Timing-ReadoutTimeNs`. The units are nanoseconds.
+
 # Galvanometer
 
 ## Test Procedure: Mirror Positioning
