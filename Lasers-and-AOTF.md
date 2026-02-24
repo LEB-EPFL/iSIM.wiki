@@ -8,7 +8,6 @@
 
 ### Settings
 
-- COM Port (2026/01/12): 7
 - Baud: 19200 bps
 - Line terminator: CR (carriage return)
 
@@ -35,7 +34,6 @@ Query format: `?query`
 
 ### Settings
 
-- COM Port (2026/01/12): 6
 - Baud: 9600 bps
 - Line terminator: CR LF (carriage return + line feed)
 
