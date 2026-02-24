@@ -30,6 +30,10 @@ Query format: `?query`
 - Laser Quantum (now Novanta Photonics) Gem
 - SMD12 Power Supply Unit
 
+## Properties
+
+- Maximum power: 
+
 ## Serial Control
 
 ### Settings
