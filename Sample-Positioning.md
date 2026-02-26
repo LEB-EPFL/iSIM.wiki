@@ -7,7 +7,6 @@
   - Drivers are at `\\sb-nas1.rcp.epfl.ch\LEB\Lab_business\Instruments\iSIM\Drivers\Mad City Labs`
   - 2017 drivers do not work with Windows 11 and higher
   - Driver updates require writing to MCL
-- Micro-Manager device adapter: <https://micro-manager.org/MCL_MicroDrive>
 
 ## Micro-Manager
 
