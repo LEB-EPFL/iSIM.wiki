@@ -23,7 +23,7 @@ For triggering the NI-DAQ:
 - Photometrics Prime BSI Trigger Ready --> NI BNC-2110 USER 2
 - NI BNC-2110 USER 2 --> PFI 3 (via spring terminal jumper)
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/088abe9e-80ea-4f84-a62f-05b411213152" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/088abe9e-80ea-4f84-a62f-05b411213152" />
 
 To use the spring terminal, press down on the orange tabs with a small screw driver, insert the jumper wire, and release the tab.
 
