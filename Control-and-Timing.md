@@ -20,7 +20,7 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 
 For triggering the NI-DAQ:
 
-- Photometrics Prime BSI Trigger Ready --> NI BNC-2110 USER 2
+- Trigger Ready, Photometrics Prime BSI --> NI BNC-2110 USER 2
 - NI BNC-2110 USER 2 --> PFI 3 (via spring terminal jumper; I used 22 AWG wire)
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/088abe9e-80ea-4f84-a62f-05b411213152" />
