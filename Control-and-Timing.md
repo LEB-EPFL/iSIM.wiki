@@ -10,17 +10,22 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 ## Pin Out
 
 - AO 0: Galvanometer
-- AO 1: Input, MCL Nano-Drive 
-- AO 2: Trigger In, Photometrics Prime BSI
-- AO 3: AOTF Blanking
-- AO 4: AOTF Channel 1, Laser 488 nm
-- AO 5: AOTF Channel 2, Laser 561 nm
-- AO 6: Thorlabs LED Driver
-- AO 7: (T-connector) 2x Twitchers, Piezojena
+- AO 1: Trigger In, Photometrics Prime BSI
+- AO 2: AOTF Blanking
+- AO 3: AOTF Channel 1, Laser 488 nm
+- AO 4: AOTF Channel 2, Laser 561 nm
+- AO 5: 
+- AO 6: 
+- AO 7:
 
-## Misc
+For triggering the NI-DAQ:
 
-- No ground cable on laser control BNCs?! (AO 3, 4, and 5)
+- Photometrics Prime BSI Trigger Ready --> NI BNC-2110 USER 2
+- NI BNC-2110 USER 2 --> PFI 3 (via spring terminal jumper)
+
+<img width="1920" height="3129" alt="image" src="https://github.com/user-attachments/assets/088abe9e-80ea-4f84-a62f-05b411213152" />
+
+To use the spring terminal, press down on the orange tabs with a small screw driver, insert the jumper wire, and release the tab.
 
 ## Test Procedure: Analog Output Waveform
 
