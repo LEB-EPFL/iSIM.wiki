@@ -49,6 +49,17 @@ Query format: `?query`
 - `POWER?`: Get the current power
 - `POWER=XXX`: Set the power to XXX in mW
 
+# LED Lamp
+
+- Thorlabs M617L3
+  - S/N: 00756518
+- Thorlabs LEDD1B Driver
+
+## Misc.
+
+- **2026/03/02** Current limit set to 200 mA
+- In `MOD` mode, the LED current is i = i_max * V / V_max, where `i_max` is the current limit and V_max is 5 V.
+
 # AOTF
 
 The AOTF settings are stored in the device's EEPROM so that it requires only the NI-DAQ signals to control.
