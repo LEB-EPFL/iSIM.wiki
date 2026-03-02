@@ -91,6 +91,25 @@ Date: **2026/01/12**
 - Pin 15: Ground (GND)
 - Pin 16: Ground (GND)
 
+# Filter Wheel
+
+## Filter Positions
+
+**2026/03/02**
+
+- **0** : Blank
+- **1** : Green emission
+- **2** : Red emission
+
+The rest are blank.
+
+## Micro-Manager
+
+- Use the [SutterLambda2](https://micro-manager.org/SutterLambda2) device adapter
+  - Baud rate (for USB connection): 128000
+  - Peripheral: Wheel-A
+- Use a `State Change Speed` of `1`. Put this in the `Startup` presets of the `System` group.
+
 # Test Procedure: 488 nm Laser On/Off and Power Adjustment
 
 1. Power on power switch 1 and the PC. Log into Windows.
