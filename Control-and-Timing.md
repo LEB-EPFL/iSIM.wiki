@@ -14,7 +14,7 @@ Controls and synchronizes the galvanometer mirror, camera, and other devices
 - AO 2: AOTF Blanking
 - AO 3: AOTF Channel 1, Laser 488 nm
 - AO 4: AOTF Channel 2, Laser 561 nm
-- AO 5: 
+- AO 5: LED MOD IN
 - AO 6: 
 - AO 7:
 
