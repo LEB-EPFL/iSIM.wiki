@@ -42,6 +42,10 @@
   - Step response: 46 ms (time to traverse 10-90% of the commanded input value)
 - MCL Micro-Drive XY Stage Positioner
 
+# Filter Wheel
+
+- Sutter Lambda 10-3 Optical Filter Changer
+
 # Optics
 
 ## Objectives
