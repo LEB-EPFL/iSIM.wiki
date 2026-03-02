@@ -1,2 +1,3 @@
 - **COM 6**: Laser Quantum Gem 561 nm Laser
 - **COM 7**: Coherent Sapphire 488 nm Laser
+- **COM 9**: Sutter Lambda 10-3 Filter Wheel Controller
