@@ -17,10 +17,18 @@
 
 - Photometrics Prime BSI (serial no. A18H204007)
 
-# Lasers
+# Light Sources
+
+## Lasers
 
 - 488 nm: Coherent Sapphire
 - 561 nm: Laser Quantum (now Novanta Photonics) Gem
+
+## LED
+
+- Thorlabs M617L3
+    S/N: 00756518
+- Thorlabs LEDD1B Driver
 
 # AOTF and Synthesizer
 
