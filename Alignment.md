@@ -4,6 +4,7 @@
 1. Ensure that the alignment laser is collimated. Below is a table of wavefront radii of curvature at different distances from the laser as measured with a Shack-Hartmann wavefront sensor.
 
 | Distance, cm |    RoC, m |
+|--------------|-----------|
 |        50 cm | -30 +/- 1 |
 |        75 cm | -35 +/- 2 |
 |       100 cm | -40 +/- 3 |
