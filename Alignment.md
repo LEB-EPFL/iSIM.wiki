@@ -28,4 +28,4 @@ Beam height above table surface: 160 mm
 1. Insert a coverslip adter the ND filter to pick off the reflected beam.
 1. Image the picked off beam on the Shack-Hartmann sensor. Mark its location. Be sure not to saturate the image.
 1. Insert scan lens one (SL1) and place it such that the distance between the mirror and the lens housing is approximately 170 mm. Use the speckle size from scattering from a white piece of paper to verify that the mirror is near focus.
-1. Adjust positioning of SL1 until the pick off beam is recentered on the camera and the forward the beam goes through both irises.
+1. Adjust positioning of SL1 until the pick off beam is recentered on the camera and the forward the beam goes through both irises. Forward and backward beams may not agree completely; this is OK. Align them as close as possible.
