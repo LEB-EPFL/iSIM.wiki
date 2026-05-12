@@ -6,6 +6,7 @@ Beam height above table surface: 160 mm
 
 - **SL** - Scan lens
 - **Galvo** - Galvanometer mirror
+- **VAT** - Vertical alignment tool
 
 # Set Up
 
@@ -39,3 +40,9 @@ Beam height above table surface: 160 mm
 1. Insert SL2 and place it approximately 170 mm after the galvo. Align its transverse position so that the forward and backward beams pass through all irises.
 1. Insert the Shack-Hartmann wavefront sensor after SL2. Adjust SL2's axial position until the output beam is collimated (absolute value of the radius of curvature is greater than about 30 m, the value of the beam's RoC directly out of the alignment laser).
 1. Remove the wavefront sensor and iterate over the last two steps until transverse and axial alignments are good.
+
+### Align Objective and Tube Lens
+
+1. Insert two mirrors after SL2 in a figure 4 configuration. Use two irises to align the beam into the 90 degree upward folding mirror. (One iris is on the mirror mount in the photos.)
+1. Insert the vertical alignment tool (VAT) into the objective barrel. Use the adjustment screws on the folding mirror to align the beam to the tool's iris. Use the the adjustment screws on the mirror in the figure 4 assembly that is closest to the assembly to align the beam into the iris on the folding mirror mount. Iterate until good alignment through both irises is achieved.
+1. Remove the VAT and insert the objective. If the beam exits the objective at an angle, adjust the folding mirror's position until the beam travels vertically.
