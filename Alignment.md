@@ -36,8 +36,11 @@ Beam height above table surface: 160 mm
 ### Align Galvo and Scan Lenses 1 and 2
 
 1. Set the galvanometer voltage to 0V
+1. Place two irises on a row of bolt holes on the table before the galvo.
+1. Put the alignment laser on the table and aim it at the galvo.
+  - Note for next time: Put it farther from SL1 than in the photo below so that it can be used to coalign with the excitation beams.
 1. Put an adjustable ND filter in front of the laser beam.
-1. Place two irises on a row of bolt holes on the table. Align the laser to them.
+1. Align the laser to them.
 1. Insert the galvanometer mirror and place it so that the beam is roughly in the center of the mirror.
 
 <img width="800" alt="alignment_0" src="https://github.com/user-attachments/assets/b5e602e5-c356-4e39-ae7a-296f71b8b8d2" />
