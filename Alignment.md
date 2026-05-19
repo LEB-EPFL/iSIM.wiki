@@ -7,6 +7,7 @@ Beam height above table surface: 160 mm
 - **SL** - Scan lens
 - **Galvo** - Galvanometer mirror
 - **VAT** - Vertical alignment tool
+- **TL** - Tube lens
 
 # Set Up
 
@@ -58,3 +59,17 @@ Beam height above table surface: 160 mm
 1. Reinsert the tube lens and stop down the beam using one or more irises from previous steps. Verify that the beam hits the mark. If it doesn't, slightly adjust its transverse alignment, taking care to ensure that the axial alignment is minimally affected.
 1. Reposition the iris right before the tube lens, after the figure 4 folding mirrors. (It will be slightly off because the last mirror in the figure 4 was used to align the beam to the VAT.) Stop it down. Insert an alignment disk and change the lens's tip/tilt alignment until the back reflections are centered on the axis.
 1. Open all irises in the path. Reinsert the objective, paying attention to eye safety. Most likely the beam will not hit its mark on the top of the enclosure but instead travel at a slight angle out of the objective. If this happens, loosen the four screws on the 90 degree brackets that attach the MCL microscope body to the table and carefully move the whole body until the beam hits its mark. This has the effect of centering the objective on the laser beam.
+  - Using a rubber mallet and soft taps on the microscope body help if you cannot displace the stage in fine-enough movements.
+  - If the placement of the bolt holes do not allow you to align the beam to its mark, use [Thorlabs CL5](https://www.thorlabs.com/item/CL5) table clamps to clamp the 90 degree brackets to the table.
+
+### Align the Galvo/Scan Lens Assembly to the Objective/Tube Lens Assembly
+
+This is a critical section because we will have to transfer our datum from the laser to irises and back. Be sure to follow the sequence.
+
+1. Insert a second iris between the figure 4 folding mirrors and the tube lens. Ensure it and the second iris in the same space are centered on the beam.
+1. Insert the wavefront sensor after the tube lens.
+1. Activate the wavefront sensor and mark the beam center.
+1. Move the alignment laser to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
+1. Use the wavefront sensor to find the approximate mirror locations that produce a collimated beam after the TL. Take care to put the focus of SL2 in free space and not near one of the mirror surfaces. (It and any dust on it will be imaged onto the sample plane.)
+1. Once the approximate axial positions are found, put the beam near the mirror centers and align the beam back onto the path.
+1. Iterate until the mirror positions produce a collimated beam after the TL and the beam is recentered on the path.
