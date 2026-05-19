@@ -124,7 +124,7 @@ The rest are blank.
 # Test Procedure: 488 nm Laser On/Off and Power Adjustment
 
 1. Power on power switch 1 and the PC. Log into Windows.
-1. Open termite. Connect to 488 nm laser COM port (see above for number). (Use a baud rate of 19200 and CR line terminator.)
+1. Open termite. Connect to 488 nm laser COM port (see [here](https://github.com/LEB-EPFL/iSIM/wiki/COM-Ports) for number). (Use a baud rate of 19200 and CR line terminator.)
 1. Enable laser servo with command `L=1`
 1. Set output power to minimum value of 30 mw `P=30`.
 1. Open the NI MAX software.
@@ -139,7 +139,7 @@ The rest are blank.
 # Test Procedure: 561 nm Laser On/Off and Power Adjustment
 
 1. Power on power switch 1 and the PC. Log into Windows.
-1. Open termite. Connect to 561 nm laser COM port (see above for number). (Use a baud rate of 9600 and CR-LF line terminator.)
+1. Open termite. Connect to 561 nm laser COM port (see [here](https://github.com/LEB-EPFL/iSIM/wiki/COM-Ports) for number). (Use a baud rate of 9600 and CR-LF line terminator.)
 1. Turn on the laser with command `on`
 1. Open the NI MAX software.
 1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 5` (561 nm laser) channels.
