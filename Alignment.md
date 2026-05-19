@@ -125,4 +125,5 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Insert the first, 40 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards lasers).
 1. Use the wavefront sensor to ensure that the beam after the 400 mm lens is collimated. Adjust the axial position of either lens until this is the case.
 1. Iterate the positioning from the last two steps until satisfied.
+1. Check one last time for beam coalignment between the 488 and 561 nm beams. Use the mirrors on the 561 nm laser for fine adjustments.
 
