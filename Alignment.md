@@ -50,14 +50,26 @@ Beam height above table surface: 160 mm
 
 <img width="800" height="602" alt="alignment_1" src="https://github.com/user-attachments/assets/d62c2501-9778-463f-a097-d1ca0eb2bf9d" />
 
-1. Close down both irises. Insert a mirror after the second iris and align the back reflected beam back through both irises.
-1. Insert a coverslip after the ND filter to pick off the reflected beam.
-1. Insert two new irises to define the path of the pick off beam. Their absolute position doesn't matter.
-1. Insert scan lens one (SL1) and place it such that the distance between the mirror and the lens housing is approximately 170 mm. Use the speckle size from scattering from a white piece of paper to verify that the mirror is near or at focus.
-1. Adjust positioning of SL1 until the pick off beam is recentered through the irises and the forward the beam goes through both irises. Forward and backward beams may not agree completely; this is OK. Align them as close as possible.
-1. Insert SL2 and place it approximately 170 mm after the galvo. Align its transverse position so that the forward and backward beams pass through all irises.
-1. Insert the Shack-Hartmann wavefront sensor after SL2. Adjust SL2's axial position until the output beam is collimated (absolute value of the radius of curvature is greater than about 30 m, the value of the beam's RoC directly out of the alignment laser).
-1. Remove the wavefront sensor and iterate over the last two steps until transverse and axial alignments are good.
+8. Close down both irises. Insert a mirror after the second iris and align the back reflected beam back through both irises.
+
+<img width="800" height="1063" alt="alignment_2" src="https://github.com/user-attachments/assets/47af15fe-ec5d-45db-aaec-557228d1b1e9" />
+
+9. Insert a coverslip after the ND filter to pick off the reflected beam.
+
+<img width="800" height="1063" alt="alignment_3" src="https://github.com/user-attachments/assets/da08708d-c99f-4a0c-aea4-ca333bb02921" />
+
+10. Insert two new irises to define the path of the pick off beam. Their absolute position doesn't matter.
+
+<img width="800" height="1063" alt="alignment_4" src="https://github.com/user-attachments/assets/2b6f80e2-144c-49c5-98f9-438ed2bdff3b" />
+
+11. Insert scan lens one (SL1) and place it such that the distance between the mirror and the lens housing is approximately 170 mm. Use the speckle size from scattering from a white piece of paper to verify that the mirror is near or at focus.
+12. Adjust positioning of SL1 until the pick off beam is recentered through the irises and the forward the beam goes through both irises. Forward and backward beams may not agree completely; this is OK. Align them as close as possible.
+13. Insert SL2 and place it approximately 170 mm after the galvo. Align its transverse position so that the forward and backward beams pass through all irises.
+14. Insert the Shack-Hartmann wavefront sensor after SL2. Adjust SL2's axial position until the output beam is collimated (absolute value of the radius of curvature is greater than about 30 m, the value of the beam's RoC directly out of the alignment laser).
+
+<img width="800" height="1063" alt="alignment_5" src="https://github.com/user-attachments/assets/74c4a5a2-cf84-4ea7-91fe-4b9bae326b7b" />
+
+15. Remove the wavefront sensor and iterate over the last two steps until transverse and axial alignments are good.
 
 ### Align Objective and Tube Lens
 
@@ -65,10 +77,10 @@ Beam height above table surface: 160 mm
 1. Insert the vertical alignment tool (VAT) into the objective barrel. Use the tip/tilt adjustment screws on the folding mirror and adjust its position on the table until the beam is traveling approximately vertical and is centered along the axis where the objective will be placed. 2x tip/tilt adjusters and x/y positioning provide the full four degrees of freedom for beam positioning. **You will not be able to exactly align the beam until the next step. Just make it approximate.**
 1. Remove the alignment disk from the lower cage plate on the VAT. Use the adjustment screws on the folding mirror to align the beam to the tool's iris at the far end of the tool. Insert the alignment disk. Use the adjustment screws on the mirror in the figure 4 assembly that is closest to the assembly to align the beam into the hole in the alignment disk. Iterate until good alignment through both irises is achieved.
 1. Remove the VAT and insert the objective. Verify that the beam is traveling approximately vertically after the objective.
-  1. Almost certainly the beam will not being traveling perfectly vertical. This is OK for now. If it at least is close, use the tip/tilt adjusters on the folding mirror to redirect the beam vertically.
-  1. When debugging, you can also verify visually that the beam is entering the center of the objective's rear aperture.
+  - Almost certainly the beam will not being traveling perfectly vertical. This is OK for now. If it at least is close, use the tip/tilt adjusters on the folding mirror to redirect the beam vertically.
+  - When debugging, you can also verify visually that the beam is entering the center of the objective's rear aperture.
 1. **Set the laser to the lowest possible power such that you can just see the beam leaving the objective. This is the most dangerous part of the alignment.** Insert the tube lens. Adjust its height by raising and lowering the post in the post holder until the correct height is found for maintaining a vertical beam path. Lock this position in place with a C-clamp. You may also need to roughly adjust the lens's transverse and axial positions to find the beam and place the focus of tube lens in the objective's back focal to start this step.
-  1. Setting the vertical position first will confine beam displacements to a vertical plane so that you can stand outside of this plane for eye safety during alignment.
+  - Setting the vertical position first will confine beam displacements to a vertical plane so that you can stand outside of this plane for eye safety during alignment.
 1. Next, find the axial position of the lens such that the focal planes of the tube lens and objective are coplanar. This can be done by eye by inserting an index card into the beam after the objective to observe its size while simultaneously moving the lens's axial position until its size is a minimum. There will be a large, maybe ~1 centimeter range of lens axial positions in which it will be difficult to identify when the spot size has been minimized. This means the precision of finding the coplanar point is relatively low.
   1. Alternatively, use the beam view on the wavefront sensor as shown in the image below. Note that the beam's radius of curvature will not change much with lens axial position. Instead, use the x and y diameter readouts from the wavefront sensor and mark the range of lens axial position that have been tried. Use a method of bisections to find the tube lens axial position that minimizes the beam size.
 1. Fix the tube lens to the table. Attach a C-clamp to the post so that the lens can be removed and replaced in the same position.
@@ -78,6 +90,8 @@ Beam height above table surface: 160 mm
 1. Open all irises in the path. Reinsert the objective, paying attention to eye safety. Most likely the beam will not hit its mark on the top of the enclosure but instead travel at a slight angle out of the objective. If this happens, loosen the four screws on the 90 degree brackets that attach the MCL microscope body to the table and carefully move the whole body until the beam hits its mark. This has the effect of centering the objective on the laser beam.
   - Using a rubber mallet and soft taps on the microscope body help if you cannot displace the stage in fine-enough movements.
   - If the placement of the bolt holes do not allow you to align the beam to its mark, use [Thorlabs CL5](https://www.thorlabs.com/item/CL5) table clamps to clamp the 90 degree brackets to the table.
+
+<img width="800" height="602" alt="alignment_6" src="https://github.com/user-attachments/assets/57f67055-7664-4c97-badc-f7ebb4867b52" />
 
 ### Align the Galvo/Scan Lens Assembly to the Objective/Tube Lens Assembly
 
