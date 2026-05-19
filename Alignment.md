@@ -14,6 +14,7 @@ Beam height above table surface: 160 mm
 - Alignment laser (1 is necessary, 2 are better)
 - Wavefront sensor
 - Coverglass
+- Variable neutral density filter, such as [Thorlabs NDC-50C-2M-A](https://www.thorlabs.com/item/NDC-50C-2M-A)
 
 # Procedure
 
@@ -38,7 +39,13 @@ Beam height above table surface: 160 mm
 1. Put an adjustable ND filter in front of the laser beam.
 1. Place two irises on a row of bolt holes on the table. Align the laser to them.
 1. Insert the galvanometer mirror and place it so that the beam is roughly in the center of the mirror.
+
+<img width="800" alt="alignment_0" src="https://github.com/user-attachments/assets/b5e602e5-c356-4e39-ae7a-296f71b8b8d2" />
+
 1. Use C-clamps to move the two irises after the mirror on a column of bolt holes. Position the galvanometer so that the beam passes through the irises at these new positions.
+
+<img width="800" height="602" alt="alignment_1" src="https://github.com/user-attachments/assets/d62c2501-9778-463f-a097-d1ca0eb2bf9d" />
+
 1. Close down both irises. Insert a mirror after the second iris and align the back reflected beam back through both irises.
 1. Insert a coverslip after the ND filter to pick off the reflected beam.
 1. Insert two new irises to define the path of the pick off beam. Their absolute position doesn't matter.
