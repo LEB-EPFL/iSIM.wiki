@@ -128,7 +128,7 @@ The rest are blank.
 1. Enable laser servo with command `L=1`
 1. Set output power to minimum value of 30 mw `P=30`.
 1. Open the NI MAX software.
-1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 4` (488 nm laser) channels.
+1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 2` (blanking) and `ao 3` (488 nm laser) channels.
 1. Select a `Square Wave` test signal type
 1. For the Blanking channel voltage, set the range to [0V, 10V].
 1. For the 488 nm modulation channel, set the range to [0V, 10V].
@@ -142,7 +142,7 @@ The rest are blank.
 1. Open termite. Connect to 561 nm laser COM port (see [here](https://github.com/LEB-EPFL/iSIM/wiki/COM-Ports) for number). (Use a baud rate of 9600 and CR-LF line terminator.)
 1. Turn on the laser with command `on`
 1. Open the NI MAX software.
-1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 3` (blanking) and `ao 5` (561 nm laser) channels.
+1. Select `Devices and Interfaces > NI PCI-6733 "Dev1" > Create Task...` if a task for this test is not already created (otherwise open the task from Data Neighborhood > NI-DAQmx Tasks`. Select `Generate Signals > Analog Output > Voltage`. Choose both `ao 2` (blanking) and `ao 4` (561 nm laser) channels.
 1. Select a `Square Wave` test signal type
 1. For the Blanking channel voltage, set the range to [0V, 10V].
 1. For the 561 nm modulation channel, set the range to [0V, 10V].
