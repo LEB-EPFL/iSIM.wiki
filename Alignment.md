@@ -106,4 +106,5 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Insert the dichroic into the beam path. The alignment laser should transmit through it. The beam hitting the mark on the ceiling will have been displaced slightly.
 1. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
 1. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
+1. Check the 561 nm laser as well.
 
