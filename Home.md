@@ -21,11 +21,11 @@ Welcome to the iSIM wiki!
 
 ## 488 nm Laser On/Off and Power Adjustment via the AOTF
 
-<https://github.com/LEB-EPFL/iSIM/wiki/Lasers-and-AOTF#test-procedure-488-nm-laser-onoff-and-power-adjustment>
+<https://github.com/LEB-EPFL/iSIM/wiki/Light-Sources,-AOTF,-and-Filter-Wheel#test-procedure-488-nm-laser-onoff-and-power-adjustment>
 
 ## 561 nm Laser On/Off and Power Adjustment via the AOTF
 
-<https://github.com/LEB-EPFL/iSIM/wiki/Lasers-and-AOTF#test-procedure-561-nm-laser-onoff-and-power-adjustment>
+<https://github.com/LEB-EPFL/iSIM/wiki/Light-Sources,-AOTF,-and-Filter-Wheel#test-procedure-561-nm-laser-onoff-and-power-adjustment>
 
 ## Generate Analog Waveforms with the NI-DAQ
 
