@@ -15,7 +15,9 @@ Beam height above table surface: 160 mm
 - Wavefront sensor
 - Coverglass
 
-# Set Up
+# Procedure
+
+## Set Up
 
 1. Ensure that the alignment laser is level with the table by checking its height at two separate, far apart locations on the bench.
 1. Ensure that the alignment laser is collimated. Below is a table of wavefront radii of curvature at different distances from the laser as measured with a Shack-Hartmann wavefront sensor.
@@ -28,9 +30,7 @@ Beam height above table surface: 160 mm
 |        75 cm | -35 +/- 2 |
 |       100 cm | -40 +/- 3 |
 
-# Excitation Path
-
-## Phase 1
+## Excitation Path
 
 ### Align Galvo and Scan Lenses 1 and 2
 
