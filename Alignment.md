@@ -11,7 +11,7 @@ Beam height above table surface: 160 mm
 
 ## Equipment
 
-- Alignment laser (1 is necessary, 2 are better)
+- Alignment laser at 532 nm (1 is necessary, 2 are better)
 - Wavefront sensor
 - Coverglass
 - Variable neutral density filter, such as [Thorlabs NDC-50C-2M-A](https://www.thorlabs.com/item/NDC-50C-2M-A)
@@ -95,4 +95,15 @@ This is a critical section because we will have to transfer our datum from the l
 ### Align the Excitation Lasers
 
 This section assumes that the 488 and 561 nm lasers are already coaligned. It also assumes that they go through the AOTF and periscope.
+
+1. Set the height of a new iris to the table's beam height using the alignment laser.
+1. Level the 488 nm laser beam using this single iris with a C-clamp at two different positions on the table along a line of bolt holes.
+1. Insert the second iris into the 488 nm beam path and set its height. Ensure the 488 nm beam goes through both irises.
+1. Set up a figure 4 configuration of folding mirrors to direct the beam 90 degrees towards the dichroic's future position in front of SL1.
+1. Use the alignment laser to set the height of a new iris. Don't worry too much about its height; it will be used only as a rough guide to the dichroic.
+1. Put the new iris in the path going towards the dichroic's position to roughly (and incompletely) define the 488 nm beam path to the dichroic.
+1. Check one last time that the alignment laser is hitting its mark on the top of the enclosure and is aligned to its irises.
+1. Insert the dichroic into the beam path. The alignment laser should transmit through it. The beam hitting the mark on the ceiling will have been displaced slightly.
+1. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
+1. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
 
