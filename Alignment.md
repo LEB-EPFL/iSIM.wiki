@@ -9,6 +9,12 @@ Beam height above table surface: 160 mm
 - **VAT** - Vertical alignment tool
 - **TL** - Tube lens
 
+## Equipment
+
+- Alignment laser (1 is necessary, 2 are better)
+- Wavefront sensor
+- Coverglass
+
 # Set Up
 
 1. Ensure that the alignment laser is level with the table by checking its height at two separate, far apart locations on the bench.
@@ -69,7 +75,8 @@ This is a critical section because we will have to transfer our datum from the l
 1. Insert a second iris between the figure 4 folding mirrors and the tube lens. Ensure it and the second iris in the same space are centered on the beam.
 1. Insert the wavefront sensor after the tube lens.
 1. Activate the wavefront sensor and mark the beam center.
-1. Move the alignment laser to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
+1. Move the alignment laser (or insert a new one if available) to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
 1. Use the wavefront sensor to find the approximate mirror locations that produce a collimated beam after the TL. Take care to put the focus of SL2 in free space and not near one of the mirror surfaces. (It and any dust on it will be imaged onto the sample plane.)
 1. Once the approximate axial positions are found, put the beam near the mirror centers and align the beam back onto the path.
 1. Iterate until the mirror positions produce a collimated beam after the TL and the beam is recentered on the path.
+1. Move the alignment laser back to its original position (or remove the second one before SL2 if using two lasers) and check good alignment along the entire path, including collimation after the objective and that the beam after the objective hits its mark. Use the mirrors in the figure 4 for fine adjustment into the objective if necessary.
