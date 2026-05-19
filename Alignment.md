@@ -12,7 +12,7 @@ Beam height above table surface: 160 mm
 ## Equipment
 
 - Alignment laser at 532 nm (1 is necessary, 2 are better)
-- Wavefront sensor
+- Wavefront sensor (or shear plate)
 - Coverglass
 - Variable neutral density filter, such as [Thorlabs NDC-50C-2M-A](https://www.thorlabs.com/item/NDC-50C-2M-A)
 
@@ -121,4 +121,8 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
 1. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
 1. Check the 561 nm laser as well. If it's not overlapping the 488 nm at the mark on the top of the enclosure, then tune the mirrors immediately after the 561 nm laser device itself.
+1. Insert the second, 400 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards sample).
+1. Insert the first, 40 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards lasers).
+1. Use the wavefront sensor to ensure that the beam after the 400 mm lens is collimated. Adjust the axial position of either lens until this is the case.
+1. Iterate the positioning from the last two steps until satisfied.
 
