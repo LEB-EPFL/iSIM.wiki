@@ -8,6 +8,7 @@ Beam height above table surface: 160 mm
 - **Galvo** - Galvanometer mirror
 - **VAT** - Vertical alignment tool
 - **TL** - Tube lens
+- **RL** - Relay lens
 
 ## Equipment
 
@@ -127,3 +128,6 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Iterate the positioning from the last two steps until satisfied.
 1. Check one last time for beam coalignment between the 488 and 561 nm beams. Use the mirrors on the 561 nm laser for fine adjustments.
 
+## Emission Path
+
+### Align Relay Lens (RL) 1
