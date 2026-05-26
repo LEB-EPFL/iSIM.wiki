@@ -135,4 +135,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Move the alignment laser to the space between the galvo and SL1. Send the beam through SL1.
 1. Align the laser to SL1. Use the two irises in the laser excitation path, **taking care to use the reflection from the dichroic's front surface**, i.e. the one closest to the sample. Blocking the reflection from the dichroic's back surface at the front focal plane of SL1 helps with this.
 1. Set the height of two irises to the laser beam, and then place them after the folding mirror to define the beam path to RL1.
-1. Align the folding mirror before RL1 to the newly set irises. You might need to adjust the iris heights if the beam leaving SL1 is not perfectly horizontal to the table.  
+1. Align the folding mirror before RL1 to the newly set irises. You might need to adjust the iris heights if the beam leaving SL1 is not perfectly horizontal to the table.
+1. Insert RL1 in its approximate position 490 mm after SL1. Align it in the two directions transverse to the beam.
+1. Insert the wavefront sensor and align RL1 axially until the beam is collimated.
+1. Iterate over the previous two steps until the lens is aligned to the alignment beam.
