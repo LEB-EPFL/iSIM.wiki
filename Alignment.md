@@ -16,6 +16,7 @@ Beam height above table surface: 160 mm
 - Wavefront sensor (or shear plate)
 - Coverglass
 - Variable neutral density filter, such as [Thorlabs NDC-50C-2M-A](https://www.thorlabs.com/item/NDC-50C-2M-A)
+- Frosted alignment disk, such as [Thorlabs DG10-1500-H1-MD](https://www.thorlabs.com/item/DG10-1500-H1-MD)
 
 # Procedure
 
@@ -78,33 +79,33 @@ Beam height above table surface: 160 mm
 
 <img width="800" height="1063" alt="alignment_7" src="https://github.com/user-attachments/assets/8115bebb-9120-4d6d-9d76-c1444cb5b691" />
 
-1. Insert the vertical alignment tool (VAT) into the objective barrel. Use the tip/tilt adjustment screws on the folding mirror and adjust its position on the table until the beam is traveling approximately vertical and is centered along the axis where the objective will be placed. 2x tip/tilt adjusters and x/y positioning provide the full four degrees of freedom for beam positioning. **You will not be able to exactly align the beam until the next step. Just make it approximate.**
+2. Insert the vertical alignment tool (VAT) into the objective barrel. Use the tip/tilt adjustment screws on the folding mirror and adjust its position on the table until the beam is traveling approximately vertical and is centered along the axis where the objective will be placed. 2x tip/tilt adjusters and x/y positioning provide the full four degrees of freedom for beam positioning. **You will not be able to exactly align the beam until the next step. Just make it approximate.**
 
 <img width="800" height="1063" alt="alignment_8" src="https://github.com/user-attachments/assets/03d10e10-41b4-40bf-aaf7-c02dc9596f97" />
 
 <img width="800" height="1063" alt="alignment_9" src="https://github.com/user-attachments/assets/13ad1464-86fc-4774-a26a-9cdfff0c7188" />
 
-1. Remove the alignment disk from the lower cage plate on the VAT. Use the adjustment screws on the folding mirror to align the beam to the tool's iris at the far end of the tool. Insert the alignment disk. Use the adjustment screws on the mirror in the figure 4 assembly that is closest to the assembly to align the beam into the hole in the alignment disk. Iterate until good alignment through both irises is achieved.
+3. Remove the alignment disk from the lower cage plate on the VAT. Use the adjustment screws on the folding mirror to align the beam to the tool's iris at the far end of the tool. Insert the alignment disk. Use the adjustment screws on the mirror in the figure 4 assembly that is closest to the assembly to align the beam into the hole in the alignment disk. Iterate until good alignment through both irises is achieved.
 
 <img width="800" height="1063" alt="alignment_10" src="https://github.com/user-attachments/assets/509ea5dd-b969-4044-b426-edb91a93793a" />
 
-1. Remove the VAT and insert the objective. Verify that the beam is traveling approximately vertically after the objective.
+4. Remove the VAT and insert the objective. Verify that the beam is traveling approximately vertically after the objective.
   - Almost certainly the beam will not being traveling perfectly vertical. This is OK for now. If it at least is close, use the tip/tilt adjusters on the folding mirror to redirect the beam vertically.
   - When debugging, you can also verify visually that the beam is entering the center of the objective's rear aperture.
-1. **Set the laser to the lowest possible power such that you can just see the beam leaving the objective. This is the most dangerous part of the alignment.** Insert the tube lens. Adjust its height by raising and lowering the post in the post holder until the correct height is found for maintaining a vertical beam path. Lock this position in place with a C-clamp. You may also need to roughly adjust the lens's transverse and axial positions to find the beam and place the focus of tube lens in the objective's back focal plane to start this step.
+5. **Set the laser to the lowest possible power such that you can just see the beam leaving the objective. This is the most dangerous part of the alignment.** Insert the tube lens. Adjust its height by raising and lowering the post in the post holder until the correct height is found for maintaining a vertical beam path. Lock this position in place with a C-clamp. You may also need to roughly adjust the lens's transverse and axial positions to find the beam and place the focus of tube lens in the objective's back focal plane to start this step.
   - Setting the vertical position first will confine beam displacements to a vertical plane so that you can stand outside of this plane for eye safety during alignment.
-1. Next, find the axial position of the lens such that the focal planes of the tube lens and objective are coplanar. This can be done by eye by inserting an index card into the beam after the objective to observe its size while simultaneously moving the lens's axial position until its size is a minimum. There will be a large, maybe ~1 centimeter range of lens axial positions in which it will be difficult to identify when the spot size has been minimized. This means the precision of finding the coplanar point is relatively low.
-  1. Alternatively, use the beam view on the wavefront sensor as shown in the image below. Note that the beam's radius of curvature will not change much with lens axial position. Instead, use the x and y diameter readouts from the wavefront sensor and mark the range of lens axial position that have been tried. Use a method of bisections to find the tube lens axial position that minimizes the beam size.
+6. Next, find the axial position of the lens such that the focal planes of the tube lens and objective are coplanar. This can be done by eye by inserting an index card into the beam after the objective to observe its size while simultaneously moving the lens's axial position until its size is a minimum. There will be a large, maybe ~1 centimeter range of lens axial positions in which it will be difficult to identify when the spot size has been minimized. This means the precision of finding the coplanar point is relatively low.
+  - Alternatively, use the beam view on the wavefront sensor as shown in the image below. Note that the beam's radius of curvature will not change much with lens axial position. Instead, use the x and y diameter readouts from the wavefront sensor and mark the range of lens axial position that have been tried. Use a method of bisections to find the tube lens axial position that minimizes the beam size.
 
 <img width="800" height="1063" alt="alignment_11" src="https://github.com/user-attachments/assets/98653e62-d6d4-41d6-8823-5b024d0cf5cb" />
 
 <img width="800" height="1063" alt="alignment_12" src="https://github.com/user-attachments/assets/ca2a577b-e2a4-4fda-8587-7fbf133ec71a" />
 
-1. Fix the tube lens to the table. Attach a C-clamp to the post so that the lens can be removed and replaced in the same position.
-1. Remove the objective and tube lens. Reinsert the VAT, align to it as before, and mark where the beam hits the top of the table's enclosure.
-1. Reinsert the tube lens and stop down the beam using one or more irises from previous steps. Verify that the beam hits the mark. If it doesn't, slightly adjust its transverse alignment, taking care to ensure that the axial alignment is minimally affected.
-1. Reposition the iris right before the tube lens, after the figure 4 folding mirrors. (It will be slightly off because the last mirror in the figure 4 was used to align the beam to the VAT.) Stop it down. Insert an alignment disk and change the lens's tip/tilt alignment until the back reflections are centered on the axis.
-1. Open all irises in the path. Reinsert the objective, paying attention to eye safety. Most likely the beam will not hit its mark on the top of the enclosure but instead travel at a slight angle out of the objective. If this happens, loosen the four screws on the 90 degree brackets that attach the MCL microscope body to the table and carefully move the whole body until the beam hits its mark. This has the effect of centering the objective on the laser beam.
+7. Fix the tube lens to the table. Attach a C-clamp to the post so that the lens can be removed and replaced in the same position.
+8. Remove the objective and tube lens. Reinsert the VAT, align to it as before, and mark where the beam hits the top of the table's enclosure.
+9. Reinsert the tube lens and stop down the beam using one or more irises from previous steps. Verify that the beam hits the mark. If it doesn't, slightly adjust its transverse alignment, taking care to ensure that the axial alignment is minimally affected.
+10. Reposition the iris right before the tube lens, after the figure 4 folding mirrors. (It will be slightly off because the last mirror in the figure 4 was used to align the beam to the VAT.) Stop it down. Insert an alignment disk and change the lens's tip/tilt alignment until the back reflections are centered on the axis.
+11. Open all irises in the path. Reinsert the objective, paying attention to eye safety. Most likely the beam will not hit its mark on the top of the enclosure but instead travel at a slight angle out of the objective. If this happens, loosen the four screws on the 90 degree brackets that attach the MCL microscope body to the table and carefully move the whole body until the beam hits its mark. This has the effect of centering the objective on the laser beam.
   - Using a rubber mallet and soft taps on the microscope body help if you cannot displace the stage in fine-enough movements.
   - If the placement of the bolt holes do not allow you to align the beam to its mark, use [Thorlabs CL5](https://www.thorlabs.com/item/CL5) table clamps to clamp the 90 degree brackets to the table.
 
@@ -115,55 +116,55 @@ Beam height above table surface: 160 mm
 This is a critical section because we will have to transfer our datum from the laser to irises and back. Be sure to follow the sequence.
 
 1. Insert a second iris between the figure 4 folding mirrors and the tube lens. Ensure it and the second iris in the same space are centered on the beam.
-1. Insert the wavefront sensor after the tube lens.
+2. Insert the wavefront sensor after the tube lens.
 
 <img width="800" height="602" alt="alignment_13" src="https://github.com/user-attachments/assets/35e0dda4-edd9-405f-9325-4edcf4444c81" />
 
-1. Activate the wavefront sensor and mark the beam center.
-1. Move the alignment laser (or insert a new one if available) to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
-1. Use the wavefront sensor to find the approximate mirror locations that produce a collimated beam after the TL. Take care to put the focus of SL2 in free space and not near one of the mirror surfaces. (It and any dust on it will be imaged onto the sample plane.)
-1. Once the approximate axial positions are found, put the beam near the mirror centers and align the beam back onto the path.
-1. Iterate until the mirror positions produce a collimated beam after the TL and the beam is recentered on the path.
-1. Move the alignment laser back to its original position (or remove the second one before SL2 if using two lasers) and check good alignment along the entire path, including collimation after the objective and that the beam after the objective hits its mark. Use the mirrors in the figure 4 for fine adjustment into the objective if necessary.
+3. Activate the wavefront sensor and mark the beam center.
+4. Move the alignment laser (or insert a new one if available) to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
+5. Use the wavefront sensor to find the approximate mirror locations that produce a collimated beam after the TL. Take care to put the focus of SL2 in free space and not near one of the mirror surfaces. (It and any dust on it will be imaged onto the sample plane.)
+6. Once the approximate axial positions are found, put the beam near the mirror centers and align the beam back onto the path.
+7. Iterate until the mirror positions produce a collimated beam after the TL and the beam is recentered on the path.
+8. Move the alignment laser back to its original position (or remove the second one before SL2 if using two lasers) and check good alignment along the entire path, including collimation after the objective and that the beam after the objective hits its mark. Use the mirrors in the figure 4 for fine adjustment into the objective if necessary.
 
 ### Align the Excitation Lasers
 
 This section assumes that the 488 and 561 nm lasers are already coaligned. It also assumes that they go through the AOTF and periscope.
 
 1. Set the height of a new iris to the table's beam height using the alignment laser.
-1. Level the 488 nm laser beam using this single iris with a C-clamp at two different positions on the table along a line of bolt holes.
-1. Insert the second iris into the 488 nm beam path and set its height. Ensure the 488 nm beam goes through both irises.
-1. Set up a figure 4 configuration of folding mirrors to direct the beam 90 degrees towards the dichroic's future position in front of SL1.
+2. Level the 488 nm laser beam using this single iris with a C-clamp at two different positions on the table along a line of bolt holes.
+3. Insert the second iris into the 488 nm beam path and set its height. Ensure the 488 nm beam goes through both irises.
+4. Set up a figure 4 configuration of folding mirrors to direct the beam 90 degrees towards the dichroic's future position in front of SL1.
 
 <img width="800" height="1063" alt="alignment_14" src="https://github.com/user-attachments/assets/ff439df4-06fa-4ee4-9f05-1613fdb6cf87" />
 
-1. Use the alignment laser to set the height of a new iris. Don't worry too much about its height; it will be used only as a rough guide to the dichroic.
-1. Put the new iris in the path going towards the dichroic's position to roughly (and incompletely) define the 488 nm beam path to the dichroic.
-1. Check one last time that the alignment laser is hitting its mark on the top of the enclosure and is aligned to its irises.
-1. Insert the dichroic into the beam path. The alignment laser should transmit through it. The beam hitting the mark on the ceiling will have been displaced slightly.
-1. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
+5. Use the alignment laser to set the height of a new iris. Don't worry too much about its height; it will be used only as a rough guide to the dichroic.
+6. Put the new iris in the path going towards the dichroic's position to roughly (and incompletely) define the 488 nm beam path to the dichroic.
+7. Check one last time that the alignment laser is hitting its mark on the top of the enclosure and is aligned to its irises.
+8. Insert the dichroic into the beam path. The alignment laser should transmit through it. The beam hitting the mark on the ceiling will have been displaced slightly.
+9. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
 
 <img width="800" height="1063" alt="alignment_15" src="https://github.com/user-attachments/assets/220f904d-1037-47fd-9b45-a2bb6800aae5" />
 
-1. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
-1. Check the 561 nm laser as well. If it's not overlapping the 488 nm at the mark on the top of the enclosure, then tune the mirrors immediately after the 561 nm laser device itself.
-1. Insert the second, 400 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards sample).
-1. Insert the first, 40 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards lasers).
-1. Use the wavefront sensor to ensure that the beam after the 400 mm lens is collimated. Adjust the axial position of either lens until this is the case.
+10. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
+11. Check the 561 nm laser as well. If it's not overlapping the 488 nm at the mark on the top of the enclosure, then tune the mirrors immediately after the 561 nm laser device itself.
+12. Insert the second, 400 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards sample).
+13. Insert the first, 40 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards lasers).
+14. Use the wavefront sensor to ensure that the beam after the 400 mm lens is collimated. Adjust the axial position of either lens until this is the case.
 
 <img width="800" height="602" alt="alignment_16" src="https://github.com/user-attachments/assets/f6c19e26-eb37-4113-9970-049cfb143615" />
 
-1. Iterate the positioning from the last two steps until satisfied.
-1. Check one last time for beam coalignment between the 488 and 561 nm beams. Use the mirrors on the 561 nm laser for fine adjustments.
+15. Iterate the positioning from the last two steps until satisfied.
+16. Check one last time for beam coalignment between the 488 and 561 nm beams. Use the mirrors on the 561 nm laser for fine adjustments.
 
 ## Emission Path
 
 ### Align Relay Lens (RL) 1
 
 1. Move the alignment laser to the space between the galvo and SL1. Send the beam through SL1.
-1. Align the laser to SL1. Use the two irises in the laser excitation path, **taking care to use the reflection from the dichroic's front surface**, i.e. the one closest to the sample. Blocking the reflection from the dichroic's back surface at the front focal plane of SL1 helps with this.
-1. Set the height of two irises to the laser beam, and then place them after the folding mirror to define the beam path to RL1.
-1. Align the folding mirror before RL1 to the newly set irises. You might need to adjust the iris heights if the beam leaving SL1 is not perfectly horizontal to the table.
-1. Insert RL1 in its approximate position 490 mm after SL1. Align it in the two directions transverse to the beam.
-1. Insert the wavefront sensor and align RL1 axially until the beam is collimated.
-1. Iterate over the previous two steps until the lens is aligned to the alignment beam.
+2. Align the laser to SL1. Use the two irises in the laser excitation path, **taking care to use the reflection from the dichroic's front surface**, i.e. the one closest to the sample. Blocking the reflection from the dichroic's back surface at the front focal plane of SL1 helps with this.
+3. Set the height of two irises to the laser beam, and then place them after the folding mirror to define the beam path to RL1.
+4. Align the folding mirror before RL1 to the newly set irises. You might need to adjust the iris heights if the beam leaving SL1 is not perfectly horizontal to the table.
+5. Insert RL1 in its approximate position 490 mm after SL1. Align it in the two directions transverse to the beam.
+6. Insert the wavefront sensor and align RL1 axially until the beam is collimated.
+7. Iterate over the previous two steps until the lens is aligned to the alignment beam.
