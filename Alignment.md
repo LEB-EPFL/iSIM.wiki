@@ -116,6 +116,9 @@ This is a critical section because we will have to transfer our datum from the l
 
 1. Insert a second iris between the figure 4 folding mirrors and the tube lens. Ensure it and the second iris in the same space are centered on the beam.
 1. Insert the wavefront sensor after the tube lens.
+
+<img width="800" height="602" alt="alignment_13" src="https://github.com/user-attachments/assets/35e0dda4-edd9-405f-9325-4edcf4444c81" />
+
 1. Activate the wavefront sensor and mark the beam center.
 1. Move the alignment laser (or insert a new one if available) to the space between the galvo and SL2. Align it back to the irises and mark on the wavefront sensor.
 1. Use the wavefront sensor to find the approximate mirror locations that produce a collimated beam after the TL. Take care to put the focus of SL2 in free space and not near one of the mirror surfaces. (It and any dust on it will be imaged onto the sample plane.)
@@ -131,16 +134,25 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Level the 488 nm laser beam using this single iris with a C-clamp at two different positions on the table along a line of bolt holes.
 1. Insert the second iris into the 488 nm beam path and set its height. Ensure the 488 nm beam goes through both irises.
 1. Set up a figure 4 configuration of folding mirrors to direct the beam 90 degrees towards the dichroic's future position in front of SL1.
+
+<img width="800" height="1063" alt="alignment_14" src="https://github.com/user-attachments/assets/ff439df4-06fa-4ee4-9f05-1613fdb6cf87" />
+
 1. Use the alignment laser to set the height of a new iris. Don't worry too much about its height; it will be used only as a rough guide to the dichroic.
 1. Put the new iris in the path going towards the dichroic's position to roughly (and incompletely) define the 488 nm beam path to the dichroic.
 1. Check one last time that the alignment laser is hitting its mark on the top of the enclosure and is aligned to its irises.
 1. Insert the dichroic into the beam path. The alignment laser should transmit through it. The beam hitting the mark on the ceiling will have been displaced slightly.
 1. Position the new set of figure 4 folding mirrors and the dichroic so that 1) the beam is centered on the dichroic and 2) the 488 nm beam is roughly aligned to the alignment beam path.
+
+<img width="800" height="1063" alt="alignment_15" src="https://github.com/user-attachments/assets/220f904d-1037-47fd-9b45-a2bb6800aae5" />
+
 1. Use the figure 4 folding mirrors, the two irises before the tube lens, and the mark on the top of the enclosure to align the 488 nm beam to the excitation path.
 1. Check the 561 nm laser as well. If it's not overlapping the 488 nm at the mark on the top of the enclosure, then tune the mirrors immediately after the 561 nm laser device itself.
 1. Insert the second, 400 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards sample).
 1. Insert the first, 40 mm lens of the beam expander into the path and align it to the irises and mark. Ensure it is oriented correctly (infinity towards lasers).
 1. Use the wavefront sensor to ensure that the beam after the 400 mm lens is collimated. Adjust the axial position of either lens until this is the case.
+
+<img width="800" height="602" alt="alignment_16" src="https://github.com/user-attachments/assets/f6c19e26-eb37-4113-9970-049cfb143615" />
+
 1. Iterate the positioning from the last two steps until satisfied.
 1. Check one last time for beam coalignment between the 488 and 561 nm beams. Use the mirrors on the 561 nm laser for fine adjustments.
 
