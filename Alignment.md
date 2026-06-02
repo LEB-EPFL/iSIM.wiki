@@ -98,6 +98,8 @@ Beam height above table surface: 160 mm
 
 <img width="800" height="1063" alt="alignment_11" src="https://github.com/user-attachments/assets/98653e62-d6d4-41d6-8823-5b024d0cf5cb" />
 
+<img width="800" height="1063" alt="alignment_12" src="https://github.com/user-attachments/assets/ca2a577b-e2a4-4fda-8587-7fbf133ec71a" />
+
 1. Fix the tube lens to the table. Attach a C-clamp to the post so that the lens can be removed and replaced in the same position.
 1. Remove the objective and tube lens. Reinsert the VAT, align to it as before, and mark where the beam hits the top of the table's enclosure.
 1. Reinsert the tube lens and stop down the beam using one or more irises from previous steps. Verify that the beam hits the mark. If it doesn't, slightly adjust its transverse alignment, taking care to ensure that the axial alignment is minimally affected.
