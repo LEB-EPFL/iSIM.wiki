@@ -75,8 +75,19 @@ Beam height above table surface: 160 mm
 ### Align Objective and Tube Lens
 
 1. Insert two mirrors after SL2 in a figure 4 configuration. Use two irises to align the beam into the 90 degree upward folding mirror. (One iris is on the mirror mount in the photos.)
+
+<img width="800" height="1063" alt="alignment_7" src="https://github.com/user-attachments/assets/8115bebb-9120-4d6d-9d76-c1444cb5b691" />
+
 1. Insert the vertical alignment tool (VAT) into the objective barrel. Use the tip/tilt adjustment screws on the folding mirror and adjust its position on the table until the beam is traveling approximately vertical and is centered along the axis where the objective will be placed. 2x tip/tilt adjusters and x/y positioning provide the full four degrees of freedom for beam positioning. **You will not be able to exactly align the beam until the next step. Just make it approximate.**
+
+<img width="800" height="1063" alt="alignment_8" src="https://github.com/user-attachments/assets/03d10e10-41b4-40bf-aaf7-c02dc9596f97" />
+
+<img width="800" height="1063" alt="alignment_9" src="https://github.com/user-attachments/assets/13ad1464-86fc-4774-a26a-9cdfff0c7188" />
+
 1. Remove the alignment disk from the lower cage plate on the VAT. Use the adjustment screws on the folding mirror to align the beam to the tool's iris at the far end of the tool. Insert the alignment disk. Use the adjustment screws on the mirror in the figure 4 assembly that is closest to the assembly to align the beam into the hole in the alignment disk. Iterate until good alignment through both irises is achieved.
+
+<img width="800" height="1063" alt="alignment_10" src="https://github.com/user-attachments/assets/509ea5dd-b969-4044-b426-edb91a93793a" />
+
 1. Remove the VAT and insert the objective. Verify that the beam is traveling approximately vertically after the objective.
   - Almost certainly the beam will not being traveling perfectly vertical. This is OK for now. If it at least is close, use the tip/tilt adjusters on the folding mirror to redirect the beam vertically.
   - When debugging, you can also verify visually that the beam is entering the center of the objective's rear aperture.
