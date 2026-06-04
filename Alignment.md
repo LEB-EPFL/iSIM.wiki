@@ -177,3 +177,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 5. Insert RL1 in its approximate position 490 mm after SL1. Align it in the two directions transverse to the beam.
 6. Insert the wavefront sensor and align RL1 axially until the beam is collimated.
 7. Iterate over the previous two steps until the lens is aligned to the alignment beam.
+
+### Align Scan Lenses 3 and 4
+
+1. Insert two new irises in the space between the galvo and SL4 on the line of bolt holes leading to the galvo. Align the alignment laser such that the beam passes through both irises. Ensure that it hits the center of the galvo. Note that in the image the irises are very close together to leave space for SL4 and because the pedestal fork for the galvo is in the way. The fork should be reoriented towards the upper left in the future.
