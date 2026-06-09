@@ -186,3 +186,10 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 4. Insert SL4 and align it in XY so that the forward beam is undeviated through the four irises after it.
 5. Use an index card with the lights off to find the beam focus by observing the speckle size scattered off the card onto the table. (Speckle size is a maximum at focus). Use this approximate distance determined by eye and the known back focal distance (170 mm) to gauge how far to move SL4 in the axial direction to put the focus on the galvo. Alternatively, you can use a ruler with one edge placed up against the housing of SL4 and intercept the reflected beam to ensure that the lens is 170 mm away from the galvo.
 6. Align SL4 in XY and Z until the beam is undeviated and the focus is on the galvo.
+7. Insert SL3 and place its housing 170 mm from the galvo. Use the wavefront sensor and back reflections onto the iris to align it in XYZ.
+
+### Align the Relay Lens System to SL3
+
+1. Insert two posts between the two back folding mirrors using pedestals and forks. Use post holders of the same height as those holding the irises between the galvo and SL3.
+2. Move the irises from between the galvo and SL3 to the two new posts. Use C-clamps to maintain their height. 
+3. Position the mirror just before SL3 to redirect the alignment laser between these two irises. 
