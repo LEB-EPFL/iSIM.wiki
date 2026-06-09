@@ -209,3 +209,8 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 2. Move the irises from between the galvo and SL3 to the two new posts. Use C-clamps to maintain their height. 
 3. Position the mirror just before SL3 to redirect the alignment laser between these two irises. 
 4. Move the alignment laser (or insert a second one) in the space between the galvo and SL3. I used a post holder previously used for an iris. Align the laser so that it passes through the two new irises before the folding mirror.
+4. Insert RL2 and align it in XYZ using the alignment laser, irises, and wavefront sensor.
+
+### Align the Relay System to the Excitation System
+
+1. Use the folding mirrors between RL1 and RL2 to align the alignment laser to the two irises between SL2 and the TL. Check that the alignment beam is collinear with the 488 nm beam along its path. You might need to verify that the path for the excitation lasers still looks good and adjust their folding mirrors before the dichroic if necessary.
