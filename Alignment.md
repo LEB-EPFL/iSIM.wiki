@@ -181,15 +181,30 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 ### Align Scan Lenses 3 and 4
 
 1. Insert two new irises in the space between the galvo and SL4 on the line of bolt holes leading to the galvo. Align the alignment laser such that the beam passes through both irises. **Note**: It will not necessarily hit the center of the galvo because the mirror's thickness will offset its center from the grid of bolt holes on the table.
-2. Use a base plate as a straight edge and attach it to the table. Attach pedestals to the bottom of the posts with the irises and reattach them to the table but slightly offset from their previous positions using the base plate as a guide. Realign the laser such that the beam goes through both irises **and** hits the center of the galvo. You might need to iterate a bit to achieve this. Note that in the image the irises are very close together to leave space for SL4 and because the pedestal fork for the galvo is in the way. The fork should be reoriented towards the upper left in the future.
+2. Use a base plate as a straight edge and attach it to the table. Attach pedestals to the bottom of the posts with the irises and reattach them to the table but slightly offset from their previous positions using the base plate as a guide. Realign the laser such that the beam goes through both irises **and** hits the center of the galvo. You might need to iterate a bit to achieve this. Note that in the images the irises are very close together to leave space for SL4 and because the pedestal fork for the galvo is in the way. The fork for the galvo should be reoriented towards the upper left in the future.
+
+<img width="800" height="1063" alt="alignment_20" src="https://github.com/user-attachments/assets/b720b926-b1fb-4464-a1dd-e5cab68ab4ad" />
+<img width="800" height="602" alt="alignment_21" src="https://github.com/user-attachments/assets/346b31f6-49c0-4dad-a952-54dcc5c3dc88" />
+
 3. Again using post holders mounted with pedestals and forks, mount two more irises to the table in the space between the galvo and SL3.
+
+<img width="800" height="1063" alt="alignment_22" src="https://github.com/user-attachments/assets/e1e203a6-c619-42e9-8447-3df73adffe5d" />
+
 4. Insert SL4 and align it in XY so that the forward beam is undeviated through the four irises after it.
 5. Use an index card with the lights off to find the beam focus by observing the speckle size scattered off the card onto the table. (Speckle size is a maximum at focus). Use this approximate distance determined by eye and the known back focal distance (170 mm) to gauge how far to move SL4 in the axial direction to put the focus on the galvo. Alternatively, you can use a ruler with one edge placed up against the housing of SL4 and intercept the reflected beam to ensure that the lens is 170 mm away from the galvo.
+
+<img width="800" height="1063" alt="alignment_23" src="https://github.com/user-attachments/assets/a0550f52-60b5-46e4-b9d3-554b25eb1dde" />
+
 6. Align SL4 in XY and Z until the beam is undeviated and the focus is on the galvo.
 7. Insert SL3 and place its housing 170 mm from the galvo. Use the wavefront sensor and back reflections onto the iris to align it in XYZ.
+
+<img width="800" height="1063" alt="alignment_24" src="https://github.com/user-attachments/assets/d8343487-1e97-41ff-b6c9-424b5711257d" />
 
 ### Align the Relay Lens System to SL3
 
 1. Insert two posts between the two back folding mirrors using pedestals and forks. Use post holders of the same height as those holding the irises between the galvo and SL3.
+
+<img width="800" height="602" alt="alignment_25" src="https://github.com/user-attachments/assets/c64f9e65-4d0f-4836-894e-4ccfdd06508d" />
+
 2. Move the irises from between the galvo and SL3 to the two new posts. Use C-clamps to maintain their height. 
 3. Position the mirror just before SL3 to redirect the alignment laser between these two irises. 
