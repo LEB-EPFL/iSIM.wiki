@@ -208,3 +208,4 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 2. Move the irises from between the galvo and SL3 to the two new posts. Use C-clamps to maintain their height. 
 3. Position the mirror just before SL3 to redirect the alignment laser between these two irises. 
+4. Move the alignment laser (or insert a second one) in the space between the galvo and SL3. I used a post holder previously used for an iris. Align the laser so that it passes through the two new irises before the folding mirror.
