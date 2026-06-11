@@ -17,6 +17,8 @@ Beam height above table surface: 160 mm
 - Coverglass
 - Variable neutral density filter, such as [Thorlabs NDC-50C-2M-A](https://www.thorlabs.com/item/NDC-50C-2M-A)
 - Frosted alignment disk, such as [Thorlabs DG10-1500-H1-MD](https://www.thorlabs.com/item/DG10-1500-H1-MD)
+- Color CMOS camera, such as [Thorlabs DCC1645C](https://www.thorlabs.com/item/dcc1645c)
+- Fixed focal length lens with C-mount adapter attached to the color camera. I used a F/2.4 50 mm lens from Hikrobot, stopped down to F/16.
 
 # Procedure
 
@@ -226,3 +228,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 <img width="800" height="1063" alt="alignment_27" src="https://github.com/user-attachments/assets/32263aaa-a52a-4a40-b422-b1e31bdc44fa" />
 
 <img width="800" height="1063" alt="alignment_28" src="https://github.com/user-attachments/assets/41f07ac6-663c-411b-a90c-0aded9ed936a" />
+
+3. Adjust the axial position of the pinhole array until the beam leaving RL1 is collimated. Use the wavefront sensor or shearing interferometer after RL1 to assess the degree of collimation. I measured a distance of approximately 126 mm between the edges of scan lens and pinhole housings at the position where the beam leaving RL1 was collimated.
+
+4. Insert a color camera with a machine vision lens attached in the space between the galvo and SL2 or the galvo and SL1. 
