@@ -214,3 +214,8 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 ### Align the Relay System to the Excitation System
 
 1. Use the folding mirrors between RL1 and RL2 to align the alignment laser to the two irises between SL2 and the TL. Check that the alignment beam is collinear with the 488 nm beam along its path. You might need to verify that the path for the excitation lasers still looks good and adjust their folding mirrors before the dichroic if necessary.
+
+## Microlenses and Pinholes
+
+1. Insert an alignment laser in the space between SL1 and SL2, firing towards the dichroic. Align it to the incident 488 nm laser beam and the irises in the relay system.
+2. Insert the pinhole array approximately 130 mm from the housing of SL1. This can be done by positioning the relay lenses by looking for spots in the transmitted beam. When the pinhole array is at the focus of the alignment laser, you should see a clean, spatially filtered beam due to the focus passing through a single pinhole.
