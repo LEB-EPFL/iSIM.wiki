@@ -1,6 +1,10 @@
 # General Information
 
+## Useful Distances
+
 Beam height above table surface: 160 mm
+Scan lens back focal distance: 170 mm
+Scan lens front focal distance: 130 mm
 
 ## Abbreviations
 
@@ -9,6 +13,8 @@ Beam height above table surface: 160 mm
 - **VAT** - Vertical alignment tool
 - **TL** - Tube lens
 - **RL** - Relay lens
+- **EXML** - Excitation microlens array
+- **EMML** - Emission microlens array
 
 ## Equipment
 
@@ -217,7 +223,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 1. Use the folding mirrors between RL1 and RL2 to align the alignment laser to the two irises between SL2 and the TL. Check that the alignment beam is collinear with the 488 nm beam along its path. You might need to verify that the path for the excitation lasers still looks good and adjust their folding mirrors before the dichroic if necessary.
 
-## Microlenses and Pinholes
+## Excitation Microlens Array and Pinholes
 
 1. Insert an alignment laser in the space between SL1 and SL2, firing towards the dichroic. Align it to the incident 488 nm laser beam and the irises in the relay system.
 
@@ -234,3 +240,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 4. Insert a color camera with a machine vision lens attached in the space between the galvo and SL2 or the galvo and SL1, facing towards the incoming 488 nm laser beam. Ensure that the lens is focused at infinity by imaging a far away object first, such as a cloud, and adjusting the lens's focus.
 
 5. Insert the excitation microlens array (EXML). Using both the alignment laser and the 488 nm laser, align it so that the focus spots of the 488 nm laser overlap the spots of the  alignment laser.
+
+## Camera
+
+
