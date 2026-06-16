@@ -76,3 +76,12 @@
   - Reflection: 471 nm - 491 nm and 559 nm - 568 nm > 94%
   - Transmission: 503 - 543 nm and 582 - 800 nm > 93%
   - Dimensions: 25.2 mm x 35.6 mm x 3 mm
+
+## Condenser
+
+- Olympus IX2-LWUCD
+  - NA: 0.55
+  - Working distance: 27 mm
+  - Back focal distance (measured): 14.5 mm +/- 0.1 mm
+  - Field stop distance from lens housing at 27 mm working distance (measured): 80 mm +/- 1 mm
+  - back aperture opening: 36 mm diameter
