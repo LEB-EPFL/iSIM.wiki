@@ -84,4 +84,4 @@
   - Working distance: 27 mm
   - Back focal distance (measured): 14.5 mm +/- 0.1 mm
   - Field stop distance from lens housing at 27 mm working distance (measured): 80 mm +/- 1 mm
-  - back aperture opening: 36 mm diameter
+  - Back clear aperture diameter (measured): 36 mm
