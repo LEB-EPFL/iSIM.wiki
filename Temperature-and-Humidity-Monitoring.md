@@ -2,8 +2,12 @@ I've set up two Sonoff TH16 Smart Switches with temperature and humidity sensors
 
 # IP Addresses
 
-- *tasmota-D88A5E-2654* : 10.179.89.122
-- *tasmota-D8A2E2-0738* : 10.179.89.199
+- Tasmota-Interior (inside microscope box)
+  - Hostname: tasmota-D8A2E2-0738
+  - IP address: 10.179.89.199
+- Tasmota-Exterior (outside microscope box)
+  - Hostname: tasmota-D88A5E-2654
+  - IP address: 10.179.89.122
 
 # Web UI
 
