@@ -21,5 +21,5 @@ You can use the [mosquitto](https://mosquitto.org/) command line tool for debugg
 
 ```console
 # Subscribe to all events from devices in room BSP125
- mosquitto_sub -h lebpc39 -u "USERNAME" -P "PASSWORD" -t "bsp125/#"
+mosquitto_sub -h lebpc39 -u "USERNAME" -P "PASSWORD" -t "bsp125/#"
 ```
