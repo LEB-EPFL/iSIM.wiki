@@ -11,6 +11,6 @@ I've set up two Sonoff TH16 Smart Switches with temperature and humidity sensors
 
 # Web UI
 
-1. Enter http://<IP_ADDRESS> into a web browser. (You must be on the EPFL network or VPN to reach the servers.)
+1. Enter `http://iot-leb-1` or `http://iot-leb-2` into a web browser. (You must be on the EPFL network or VPN to reach the servers.)
 2. Enter `admin` for the username
 3. Enter the password (Ask Kyle)
