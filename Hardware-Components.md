@@ -79,6 +79,8 @@
 - There are 2x stacked notch filters in the tube attached to the filter wheel
   - Semrock Stopline Notch Filter 488 (NF03-488E)
   - Semrock Stopline Notch Filter 561 (NF03-561E)
+- Chroma ET545/40m Green Emission Filter
+- Chroma ET570LP Longpass Filter (for red fluorescence)
 
 ## Condenser
 
