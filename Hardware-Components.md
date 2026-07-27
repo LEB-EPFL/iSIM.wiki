@@ -76,6 +76,9 @@
   - Reflection: 471 nm - 491 nm and 559 nm - 568 nm > 94%
   - Transmission: 503 - 543 nm and 582 - 800 nm > 93%
   - Dimensions: 25.2 mm x 35.6 mm x 3 mm
+- There are 2x stacked notch filters in the tube attached to the filter wheel
+  - Semrock Stopline Notch Filter 488 (NF03-488E)
+  - Semrock Stopline Notch Filter 561 (NF03-561E)
 
 ## Condenser
 
