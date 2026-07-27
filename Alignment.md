@@ -248,5 +248,5 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 3. Ensure that the emission microlens array (EMML) is not in the path, but that an emission filter and stacked notch filters are. Roughly position the camera in x and y using the image of the pinholes as a guide.
 4. Adjust the camera's axial position by bringing the pinholes into focus. They will be diffraction-limited and the image histogram's maximum value will be a maximum at the correct camera position.
 
-<img width="1462" height="1231" alt="A zoomed-in image of the pinholes as seen by the camera at its correct axial position." src="https://github.com/user-attachments/assets/aa717b1c-1706-449d-8ff8-63193aea499a" />
+<img width="800" alt="A zoomed-in image of the pinholes as seen by the camera at its correct axial position." src="https://github.com/user-attachments/assets/aa717b1c-1706-449d-8ff8-63193aea499a" />
 
