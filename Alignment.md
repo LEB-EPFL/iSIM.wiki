@@ -235,9 +235,11 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 3. Adjust the axial position of the pinhole array until the beam leaving RL1 is collimated. Use the wavefront sensor or shearing interferometer after RL1 to assess the degree of collimation. I measured a distance of approximately 126 mm between the edges of scan lens and pinhole housings at the position where the beam leaving RL1 was collimated.
 
-4. Insert a color camera with a machine vision lens attached in the space between the galvo and SL2 or the galvo and SL1, facing towards the incoming 488 nm laser beam. Ensure that the lens is focused at infinity by imaging a far away object first, such as a cloud, and adjusting the lens's focus.
+4. Move the alignment laser (or switch to the second one) so that it is firing backwards through the relay system, onto the pinhole array.
 
-5. Insert the excitation microlens array (EXML). Using both the alignment laser and the 488 nm laser, align it so that the focus spots of the 488 nm laser overlap the spots of the  alignment laser.
+5. Insert a color camera with a machine vision lens attached in the space between the galvo and SL2 or the galvo and SL1, facing towards the incoming 488 nm and alignment laser beams. Ensure that the lens is focused at infinity by imaging a far away object first, such as a cloud, and adjusting the lens's focus.
+
+6. Insert the excitation microlens array (EXML). Using both the alignment laser and the 488 nm laser, align it so that the focus spots of the 488 nm laser overlap the spots of the  alignment laser.
 
 ## Camera
 
