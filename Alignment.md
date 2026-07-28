@@ -227,11 +227,11 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 1. Insert an alignment laser in the space between SL1 and SL2, firing towards the dichroic. Align it to the incident 488 nm laser beam and the irises in the relay system.
 
-2. Insert the pinhole array approximately 130 mm from the housing of SL1. This can be done by positioning the relay lenses by looking for spots in the transmitted beam, such as the first image of the beam below. When the pinhole array is at the focus of the alignment laser, you should see a clean, spatially filtered beam due to the focus passing through a single pinhole like the second image of the beam below.
-
-<img width="800" height="602" alt="alignment_26" src="https://github.com/user-attachments/assets/2798bf74-f0a5-4a04-bf13-2f9780b7101f" />
+2. Insert the pinhole array approximately 130 mm from the housing of SL1. This can be done by axially adjusting the pinholes while looking for spots in the transmitted beam, such as the first image of the beam below. When the pinhole array is at the focus of the alignment laser, you should see a clean, spatially filtered beam due to the focus passing through a single pinhole like the second image of the beam below.
 
 <img width="800" height="1063" alt="alignment_27" src="https://github.com/user-attachments/assets/32263aaa-a52a-4a40-b422-b1e31bdc44fa" />
+
+<img width="800" height="602" alt="alignment_26" src="https://github.com/user-attachments/assets/2798bf74-f0a5-4a04-bf13-2f9780b7101f" />
 
 <img width="800" height="1063" alt="alignment_28" src="https://github.com/user-attachments/assets/41f07ac6-663c-411b-a90c-0aded9ed936a" />
 
