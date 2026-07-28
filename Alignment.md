@@ -246,7 +246,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 1. Use the transillumination source to illuminate the objective.
 2. Adjust the condenser until it is at its working distance from the objective front window, or 27 mm. Use an index card to look for the field stop at the intermediate image plane.
 3. Ensure that the emission microlens array (EMML) is not in the path, but that an emission filter and stacked notch filters are. Roughly position the camera in x and y using the image of the pinholes as a guide.
-4. Adjust the camera's axial position by bringing the pinholes into focus. They will be diffraction-limited and the image histogram's maximum value will be a maximum at the correct camera position.
+4. Adjust the camera's axial position by bringing the pinholes into focus. They will be at their smallest size and the image histogram's maximum value will be a maximum at the correct camera position. The image of a 40 um pinhole on the camera should be 40 um / 6.5 um = 6.2 pixels.
 
 <img width="800" alt="A zoomed-in image of the pinholes as seen by the camera at its correct axial position." src="https://github.com/user-attachments/assets/aa717b1c-1706-449d-8ff8-63193aea499a" />
 
