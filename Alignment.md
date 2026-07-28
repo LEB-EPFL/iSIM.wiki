@@ -231,8 +231,6 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 <img width="800" height="1063" alt="alignment_27" src="https://github.com/user-attachments/assets/32263aaa-a52a-4a40-b422-b1e31bdc44fa" />
 
-<img width="800" height="602" alt="alignment_26" src="https://github.com/user-attachments/assets/2798bf74-f0a5-4a04-bf13-2f9780b7101f" />
-
 <img width="800" height="1063" alt="alignment_28" src="https://github.com/user-attachments/assets/41f07ac6-663c-411b-a90c-0aded9ed936a" />
 
 3. Adjust the axial position of the pinhole array until the beam leaving RL1 is collimated. Use the wavefront sensor or shearing interferometer after RL1 to assess the degree of collimation. I measured a distance of approximately 126 mm between the edges of scan lens and pinhole housings at the position where the beam leaving RL1 was collimated.
