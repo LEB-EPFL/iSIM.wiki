@@ -64,11 +64,21 @@
 ## Scan System
 
 - 4x Special Optics 55-S190-60-VIS Scan Lenses
+  - 190 mm focal lengths
   - Serial no.'s:
     1. 14056A-1
     1. 14056A-2
     1. 14056A-3
     1. 14056A-4
+
+## Relay Lenses
+
+- 2x AC508-300-A-ML Achromats
+  - 300 mm focal lengths
+
+## Pinhole Array
+
+- Photosciences 40 um diameter pinholes, 222 um pitch
 
 ## Filters and Dichroics
 
