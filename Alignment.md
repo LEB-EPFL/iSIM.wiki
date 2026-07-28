@@ -225,6 +225,8 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 ## Excitation Microlens Array and Pinholes
 
+This is a first-pass alignment of the pinhole and excitation microlens (EXML) arrays. At the end of this step, the pinhole arrays' axial position will be fixed, and the EXMLA will be roughly positioned in xyz and rotation.
+
 1. Insert an alignment laser in the space between SL1 and SL2, firing towards the dichroic. Align it to the incident 488 nm laser beam and the irises in the relay system.
 
 2. Insert the pinhole array approximately 130 mm from the housing of SL1. This can be done by axially adjusting the pinholes while looking for spots in the transmitted beam, such as the first image of the beam below. When the pinhole array is at the focus of the alignment laser, you should see a clean, spatially filtered beam due to the focus passing through a single pinhole like the second image of the beam below.
@@ -239,7 +241,7 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 5. Insert a color camera with a machine vision lens attached in the space between the galvo and SL2 or the galvo and SL1, facing towards the incoming 488 nm and alignment laser beams. Ensure that the lens is focused at infinity by imaging a far away object first, such as a cloud, and adjusting the lens's focus.
 
-6. Insert the excitation microlens array (EXML). Using both the alignment laser and the 488 nm laser, align it so that the focus spots of the 488 nm laser overlap the spots of the  alignment laser.
+6. Insert the EXMLA array. Using both the alignment laser and the 488 nm laser, align it so that the focus spots of the 488 nm laser overlap the spots of the  alignment laser.
 
 ## Camera
 
@@ -250,3 +252,13 @@ This section assumes that the 488 and 561 nm lasers are already coaligned. It al
 
 <img width="800" alt="A zoomed-in image of the pinholes as seen by the camera at its correct axial position." src="https://github.com/user-attachments/assets/aa717b1c-1706-449d-8ff8-63193aea499a" />
 
+## Microlens and Pinhole Arrays (Final)
+
+This step assumes that you have computer control of all components using the iSIMWaveforms Micro-Manager device adapter.
+
+1. Remove the EXML and pinhole arrays from the setup.
+2. Place a [NaFITC dye lake sample](https://github.com/LEB-EPFL/iSIM/blob/main/docs/concentrated-dye-samples.pdf) on the microscope.
+3. Use the 488 nm excitation in iSIM mode to focus on a distinct feature of the sample, such as the edge of the dye distribution or a bubble. (Note 2026/07/28: Focus is at around 62 um z-position using the number 2 plate insert, a round, 25 mm coverslip holder, and a #1.5 25 mm diameter coverslip.)
+4. Enter "Alignment Mode" in the iSIM Micro-Manager plugin.
+5. Adjust the EXML axial position until it is in good focus. As an aid, set the histogram in the Micro-Manager Image Inspector to y-logarithmic mode and look for an axial position where the intensity is highest. A live line profile over a central focus spot helps, too.
+6. 
