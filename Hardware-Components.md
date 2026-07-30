@@ -82,6 +82,24 @@
 - 2x AC508-300-A-ML Achromats
   - 300 mm focal lengths
 
+## Microlens Arrays
+
+### Excitation MLA
+
+- APO-Q-P222-R2.74, Advanced Microoptic Systems
+  - focal length: 6 mm
+  - pitch: 222 µm pitch
+  - diameter: 1 inch
+  - shape: square
+
+### Emission MLA
+
+- APO-Q-P222-R0.425, Advanced Microoptic Systems
+  - focal length: 0.93 mm
+  - pitch: 222 µm pitch
+  - diameter: 1 inch
+  - shape: square
+
 ## Pinhole Array
 
 - Photosciences 40 um diameter pinholes, 222 um pitch
