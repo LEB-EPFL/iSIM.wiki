@@ -59,7 +59,13 @@
 ## Objectives
 
 - Olympus PLAPON60xO/1.42 (N1489500) Objective (Primary)
+  - Focal length: f_obj = 180 mm / 60 = 3 mm
 - Olympus APON60XOTIRF/1.49 (N2709400) Objective
+
+## Tube Lens
+
+- Edmund Optics NT49-289-INK
+  - Focal length: 350 mm
 
 ## Scan System
 
