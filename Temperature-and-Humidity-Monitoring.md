@@ -25,7 +25,7 @@ Static IP addresses were requested for the two switches by opening a ticket with
 
 The switches live in the iot-epfl virtual network zone, whereas the Mosquitto server operates on the main epfl network. There is a firewall that prevents devices in the iot-epfl zone from sending data to the main network, which means that, by default, the switches cannot publish data to the MQTT server.
 
-To solve this, I opened a ticket with EPFL IT. They configured the internal firewall to allow traffic originating from the iot zone to the server on the MQTT port.
+To solve this, I opened a ticket with EPFL IT. They configured the internal firewall to allow traffic originating from the switches' static IPs in the iot zone to the server on the MQTT port.
 
 ## Web UI
 
