@@ -12,12 +12,20 @@ Mosquitto, Telegraf, and InfluxDB are all running on lebpc39. The infrastructure
 # Sensors
  ## IP Addresses
 
+Static IP addresses were requested for the two switches by opening a ticket with EPFL IT.
+
 - Tasmota-Interior (inside microscope box)
   - Hostname: iot-leb-1
   - IP address: 10.179.89.14
 - Tasmota-Exterior (outside microscope box)
   - Hostname: iot-leb-2
   - IP address: 10.179.89.15
+
+## Firewall
+
+The switches live in the iot-epfl virtual network zone, whereas the Mosquitto server operates on the main epfl network. There is a firewall that prevents devices in the iot-epfl zone from sending data to the main network, which means that, by default, the switches cannot publish data to the MQTT server.
+
+To solve this, I opened a ticket with EPFL IT. They configured the internal firewall to allow traffic originating from the iot zone to the server on the MQTT port.
 
 ## Web UI
 
