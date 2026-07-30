@@ -260,5 +260,7 @@ This step assumes that you have computer control of all components using the iSI
 2. Place a [NaFITC dye lake sample](https://github.com/LEB-EPFL/iSIM/blob/main/docs/concentrated-dye-samples.pdf) on the microscope.
 3. Use the 488 nm excitation in iSIM mode to focus on a distinct feature of the sample, such as the edge of the dye distribution or a bubble. (Note 2026/07/28: Focus is at around 62 um z-position using the number 2 plate insert, a round, 25 mm coverslip holder, and a #1.5 25 mm diameter coverslip.)
 4. Enter "Alignment Mode" in the iSIM Micro-Manager plugin.
-5. Adjust the EXML axial position until it is in good focus. As an aid, set the histogram in the Micro-Manager Image Inspector to y-logarithmic mode and look for an axial position where the intensity is highest. A live line profile over a central focus spot helps, too.
-6. 
+5. Adjust the EXMLA axial position until it is in good focus. As an aid, set the histogram in the Micro-Manager Image Inspector to y-logarithmic mode and look for an axial position where the intensity is highest. A live line profile over a central focus spot helps, too.
+6. Use an alignment line provided by the GUI's alignment mode overlay. Adjust the x,y positions and orientation of the EXMLA until a line of fluorescence spots lies on top of the guideline.
+7. Turn off the laser excitation and activate the transillumination source. Keeping the control software in alignment mode (which locks the galvo into a single position), insert the EMMLA and adjust its axial position until the array of spots is at best focus. This means the spots are smallest and the maximum intensity is highest.
+8. Adjust the spots' x/y positions and orientations to match the same guideline used to align the EXMLA.
