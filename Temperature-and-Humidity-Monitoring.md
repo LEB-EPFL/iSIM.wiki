@@ -35,3 +35,7 @@ You can use the [mosquitto](https://mosquitto.org/) command line tool for debugg
 # Subscribe to all events from devices in room BSP125
 mosquitto_sub -h lebpc39 -u "USERNAME" -P "PASSWORD" -t "bsp125/#"
 ```
+
+# InfluxDB
+
+The database may be queried via its web UI by navigating to http://lebpc39:8086. You must be on the EPFL network or VPN to access this. Ask me (Kyle) for the username/password.
