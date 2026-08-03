@@ -270,8 +270,6 @@ This step assumes that you have computer control of all components using the iSI
 # Tune the Scan System
 1. With the NaFITC dye lake sample still on the microscope, switch back to 488 nm excitation and the green fluorescence filter. Exit alignment mode. Set the Vpp scan voltage to 0 and slow increase it until the there are no gaps left in the scan pattern and there is no overscan. The images below were take with three different values of Vpp. In order, they show 1. underscanning, 2. overscanning, 3. an optimal value of Vpp with no under- or overscan.
 
-<img width="397" height="397" alt="underscan" src="https://github.com/user-attachments/assets/62af70d8-43eb-4f4b-8d51-49eb61e75848" />
-
-<img width="397" height="397" alt="overscan" src="https://github.com/user-attachments/assets/4ae0298f-3338-4ce9-b3ad-3454efc8af1e" />
-
-<img width="397" height="397" alt="just_right" src="https://github.com/user-attachments/assets/5cfc1a9d-16c8-4562-82d2-4db13b29bd81" />
+<img width="397" height="397" alt="underscan" src="https://github.com/user-attachments/assets/4d13597a-44ee-4572-98b0-43e1c8b6bb2f" />
+<img width="397" height="397" alt="overscan" src="https://github.com/user-attachments/assets/f2801df3-ec8b-4c1a-b63c-12d1bddac03d" />
+<img width="397" height="397" alt="just_right" src="https://github.com/user-attachments/assets/2093b476-a25f-4138-9012-bacdb41aa49e" />
