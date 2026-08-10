@@ -125,3 +125,9 @@
   - Back clear aperture diameter (measured): 36 mm
   - Field stop distance from lens housing at 27 mm working distance (measured): 90 mm +/- 1 mm
   - Front focal distance: Unknown (it's probably negative; I couldn't measure it with the autocollimator)
+
+# Misc.
+
+## Flipper Mirrors
+
+- [Thorlabs MFF101/M](https://www.thorlabs.com/item/MFF101_M) x2 
