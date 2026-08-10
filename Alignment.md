@@ -256,20 +256,29 @@ This is a first-pass alignment of the pinhole and excitation microlens (EXML) ar
 
 This step assumes that you have computer control of all components using the iSIMWaveforms Micro-Manager device adapter.
 
-1. Remove the EXML and pinhole arrays from the setup.
-2. Place a [NaFITC dye lake sample](https://github.com/LEB-EPFL/iSIM/blob/main/docs/concentrated-dye-samples.pdf) on the microscope.
-3. Use the 488 nm excitation in iSIM mode to focus on a distinct feature of the sample, such as the edge of the dye distribution or a bubble. (Note 2026/07/28: Focus is at around 60 - 90 um z-position using the number 2 plate insert, a round, 25 mm coverslip holder, and a #1.5 25 mm diameter coverslip.)
-4. Enter "Alignment Mode" in the iSIM Micro-Manager plugin.
-5. Change the filter wheel to the red filter. This is done because we will use the red LED in transmission to align the pinhole and EMML arrays, and changing filters introduces a slight shift in spot locations. You can still see some fluorescence from FITC in this channel.
-5. Adjust the EXMLA axial position until it is in good focus. As an aid, set the histogram in the Micro-Manager Image Inspector to y-logarithmic mode and look for an axial position where the intensity is highest. A live line profile over a central focus spot helps, too.
-6. Use the alignment lines provided by the GUI's alignment mode overlay. Adjust the x,y positions and orientation of the EXMLA until two perpendicular lines of fluorescence spots lie on top of the guidelines.
-7. Turn off the laser excitation and activate the transillumination source. Keeping the control software in alignment mode (which locks the galvo into a single position), insert the pinhole array and adjust its x,y position and rotation until the array of spots lies on top of the same guideline.
-8. Adjust the spots' x/y positions and orientations to match the same guideline used to align the EXMLA. The axial position of the pinhole should not need to be set since it was positioned during the original rough alignment.
-9. Insert the EMMLA. Adjust its x/y/z position and orientation to match the guideline and the resulting spots are symmetric and ~2x smaller in size.
+1. Ensure that the pin hole array is still in place.
+2. Put the transilluminator into Koehler mode by adjusting its height and looking for an image of the field stop in the approximate intermediate image plane. Use an index card to see it. The condenser has a working distance of 27 mm.
+3. Enter "Alignment Mode" in the iSIM Micro-Manager plugin. Verify that you see an in-focus image of the pinholes from the transillumination light source.
+4. Set the alignment guides to -4.13 degrees. Adjust their position until a near-center image of a pinhole is at the guidelines' intersection point.
+5. Rotate the pinholes and adjust the guidelines positions (not angle!) until the array is well-aligned to the guidelines.
+6. Put the EMMLA in place approximately 129 mm behind SL3.
+7. With the pinhole array in place, adjust the rotation and x,y position of the EMMLA until the array of spot images covers the largest area on the camera.
+8. Adjust the z position of the EMMLA until the spots are at their smallest size. Use the histogram and look for a maximum in spot intensity.
+9. Iterate steps 7 and 8 until good alignment is achieved.
+10. Place a [NaFITC dye lake sample](https://github.com/LEB-EPFL/iSIM/blob/main/docs/concentrated-dye-samples.pdf) on the microscope.
+11. Carefully remove the pinhole and EMML arrays.
+12. Use the 488 nm excitation in iSIM mode to focus on a distinct feature of the sample, such as the edge of the dye distribution or a bubble. (Note 2026/07/28: Focus is at around 60 - 90 um z-position using the number 2 plate insert, a round, 25 mm coverslip holder, and a #1.5 25 mm diameter coverslip.)
+13. Carefully reinsert the pinhole and EMML arrays. Remove the EXMLA and verify alignment from steps 7 - 9 has held. If not, repeat them once more.
+14. Insert the EXMLA and use the 488 nm light source to align it in xyz and rotation. Use very small adjustments, and look for a maximum in fluorescence spot intensity.
 
 # Tune the Scan System
+
 1. With the NaFITC dye lake sample still on the microscope, switch back to 488 nm excitation and the green fluorescence filter. Exit alignment mode. Set the Vpp scan voltage to 0 and slow increase it until the there are no gaps left in the scan pattern and there is no overscan. The images below were take with three different values of Vpp. In order, they show 1. underscanning, 2. overscanning, 3. an optimal value of Vpp with no under- or overscan.
 
 <img width="397" height="397" alt="underscan" src="https://github.com/user-attachments/assets/4d13597a-44ee-4572-98b0-43e1c8b6bb2f" />
 <img width="397" height="397" alt="overscan" src="https://github.com/user-attachments/assets/f2801df3-ec8b-4c1a-b63c-12d1bddac03d" />
 <img width="397" height="397" alt="just_right" src="https://github.com/user-attachments/assets/2093b476-a25f-4138-9012-bacdb41aa49e" />
+
+# Brightfield Image Path
+
+
