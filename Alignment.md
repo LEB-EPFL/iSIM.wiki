@@ -281,4 +281,7 @@ This step assumes that you have computer control of all components using the iSI
 
 # Brightfield Image Path
 
-
+1. Insert flipper mirror 1 immediately before SL2 in the infinity space for the object (side closest to the galvo). Use the transillumination light and an index card to approximately position the mirror so that as much of it as possible hits the mirror surface.
+2. Insert the fixed folding mirror into the reflected path. Use an annular mask in the condenser tower to ensure that the pupil plane is accessible, i.e. not on the mirror surface.
+3. Remove the alignment iris closest to scan lens 4 and insert the second flipper mirror in its place. Roughly position it such that as much light as possible hits it and it sends its reflected light onto the camera.
+4. Use an index card, the micrometer screws on the fixed folding mirror, and flipper mirror 2 itself to align the transillumination light onto the camera as best as possible.
