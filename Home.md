@@ -17,6 +17,13 @@ Welcome to the iSIM wiki!
 2. Turn off power switch 2.
 3. Turn off power switch 1.
 
+# Approximate Sample Positions
+
+| Sample Holder | Metal Insert | Piezo Z Position, um |
+|---|---|---|
+| Ibidis Glass Bottom Dish | #1 | 145 |
+| #1.5 Coverslip in Metal Screw Mount | #2 | 90 |  
+
 # Test Procedures
 
 ## 488 nm Laser On/Off and Power Adjustment via the AOTF
