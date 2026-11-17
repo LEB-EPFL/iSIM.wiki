@@ -14,7 +14,7 @@ Mosquitto, Telegraf, and InfluxDB are all running on lebpc39. The infrastructure
 
 Static IP addresses were requested for the two switches by opening a ticket with EPFL IT.
 
-- Tasmota-Interior (inside microscope box)
+- ~Tasmota-Interior (inside microscope box)~ Moved to BSP 126
   - Hostname: iot-leb-1
   - IP address: 10.179.89.14
 - Tasmota-Exterior (outside microscope box)
